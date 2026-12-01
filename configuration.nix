@@ -833,7 +833,7 @@
   hardware.sane = {
     enable = true;
     netConf = "192.168.2.229";
-    extraBackends = [ pkgs.sane-backends ];
+    # extraBackends = [ pkgs.sane-backends ];
   };
 
   environment.etc."sane.d/net.conf" = {
