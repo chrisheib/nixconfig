@@ -1,7 +1,17 @@
 final: prev:
 let
-  firefoxAudioUnwrapped = prev.firefox-unwrapped.overrideAttrs (old: {
+  ccacheDir = "/run/media/stschiff/D/ccache";
+  firefoxAudioUnwrapped = (prev.firefox-unwrapped.override { enableDebugSymbols = false; }).overrideAttrs (old: {
     version = "161.0-audio";
+    nativeBuildInputs = (old.nativeBuildInputs or [ ]) ++ [ final.ccache ];
+    configureFlags = (old.configureFlags or [ ]) ++ [ "--with-ccache=${final.ccache}/bin/ccache" ];
+    preConfigure = ''
+      export CCACHE_DIR=${ccacheDir}
+      export CCACHE_COMPRESS=1
+      export CCACHE_UMASK=000
+      export CCACHE_BASEDIR=$NIX_BUILD_TOP
+      export CCACHE_MAXSIZE=30G
+    '' + (old.preConfigure or "");
     src = final.fetchFromGitHub {
       owner = "chrisheib";
       repo = "firefox";

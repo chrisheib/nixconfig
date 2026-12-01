@@ -374,7 +374,7 @@
       ];
       cores = 24; # threads per build job https://search.nixos.org/options?channel=unstable&show=nix.settings.cores&query=nix.settings
       max-jobs = 6; # parallel build jobs https://search.nixos.org/options?channel=unstable&show=nix.settings.max-jobs&query=nix.settings
-      # extra-sandbox-paths = [ config.programs.ccache.cacheDir ];
+      extra-sandbox-paths = [ "/run/media/stschiff/D/ccache" ];
       auto-optimise-store = true; # automatically optimize the Nix store after builds
     };
     # nixPath = [
@@ -863,7 +863,7 @@
     preferences = {
       "media.audio_engine" = "signalsmith-stretch";
     };
-    preferencesStatus = "locked";
+    preferencesStatus = "default";
     # nativeMessagingHosts.packages = [
     #   pkgs.kdePackages.kdeconnect-kde
     # ];
