@@ -735,8 +735,8 @@
     # appimage-run # for cura
     # unstable.cura-appimage
 
-    # smartgit
-    (callPackage /etc/nixos/derivations/smartgit-22-1.nix { })
+    smartgit
+    # (callPackage /etc/nixos/derivations/smartgit-22-1.nix { })
 
     github-desktop
 
