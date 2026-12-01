@@ -542,13 +542,13 @@
   # $ nix search wget
   environment.systemPackages = with pkgs; [
 
-    # vscode-fhs
+    vscode-fhs
     # fix for https://github.com/NixOS/nixpkgs/issues/573021
-    (vscode.overrideAttrs (oldAttrs: {
-      postFixup = (oldAttrs.postFixup or "") + ''
-        chmod +x "$out/lib/vscode/resources/app/node_modules.asar.unpacked/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime"
-      '';
-    })).fhs
+    # (vscode.overrideAttrs (oldAttrs: {
+    #   postFixup = (oldAttrs.postFixup or "") + ''
+    #     chmod +x "$out/lib/vscode/resources/app/node_modules.asar.unpacked/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime"
+    #   '';
+    # })).fhs
 
     # (my-vscode-no-sandbox.override {
     #   vscodeExtensions =
@@ -601,14 +601,14 @@
     # brave
     # mullvad-browser
     # ungoogled-chromium
-    (chromium.override {
-      enableWideVine = true;
-      commandLineArgs = [
-        "--disable-features=ExtensionManifestV2Unsupported,ExtensionManifestV2Disabled"
-        "--disable-new-avatar-menu"
-      ];
-    })
-    widevine-cdm # streaming codec for chromium
+    # (chromium.override {
+    #   enableWideVine = true;
+    #   commandLineArgs = [
+    #     "--disable-features=ExtensionManifestV2Unsupported,ExtensionManifestV2Disabled"
+    #     "--disable-new-avatar-menu"
+    #   ];
+    # })
+    # widevine-cdm # streaming codec for chromium
     # vivaldi # crashes after a while https://github.com/NixOS/nixpkgs/issues/307424
 
     kdePackages.kate # editor with sudo
