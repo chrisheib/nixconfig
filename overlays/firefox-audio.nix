@@ -16,7 +16,7 @@ let
       owner = "chrisheib";
       repo = "firefox";
       rev = "9b2555d4f4a602337e455bff3cbe4d785095f0a5";
-      hash = "sha256-BkxwDX/VOjluBhQOdbW8sXH0Wfcx/1EeTpOcbWeJpJ0=";
+      hash = "sha256-BzSzFHA3n2nbH+6ZoW6vgU+DI72BCuArma65DGAAPFc=";
     };
 
     patches = [ ];
