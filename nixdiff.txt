@@ -1,225 +1,109 @@
 <<< /run/current-system
 >>> result
 Version changes:
-[U.]  #001  appstream                       1.1.3 -> 1.2.3
-[U.]  #002  appstream-qt                    1.1.3 -> 1.2.3
-[C.]  #003  attica                          5.116.0, 6.31.0 -> 5.116.0, 6.32.0
-[U*]  #004  aurorae                         6.8.2 -> 6.8.3
-[U*]  #005  baloo                           6.31.0 -> 6.32.0
-[U*]  #006  bluedevil                       6.8.2 -> 6.8.3
-[U*]  #007  bluez-qt                        6.31.0 -> 6.32.0
-[U*]  #008  breeze                          6.8.2, 6.8.2-qt5 -> 6.8.3, 6.8.3-qt5
-[U*]  #009  breeze-gtk                      6.8.2 -> 6.8.3
-[C*]  #010  breeze-icons                    5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U.]  #011  cachix                          1.12.1-bin -> 1.15.0-bin
-[U*]  #012  carapace                        1.8.1 -> 1.8.2
-[U*]  #013  chromium                        157.0.8103.38, 157.0.8103.38-sandbox -> 158.0.8127.36, 158.0.8127.36-sandbox
-[U.]  #014  chromium-unwrapped              157.0.8103.38-sandbox, 157.0.8103.38-wv -> 158.0.8127.36-sandbox, 158.0.8127.36-wv
-[U.]  #015  cloud-hypervisor                54.0 -> 55.0
-[U*]  #016  code                            1.144.0, 1.144.0-bwrap, 1.144.0-fhsenv-profile, 1.144.0-fhsenv-rootfs, 1.144.0-init -> 1.147.0, 1.147.0-bwrap, 1.147.0-fhsenv-profile, 1.147.0-fhsenv-rootfs, 1.147.0-init
-[C+]  #017  colord                          1.4.8 -> 1.4.8, 1.4.8-man
-[U*]  #018  cpupower                        7.3.3 -> 7.3.5
-[U.]  #019  cubeb                           0-unstable-2026-09-16-lib -> 0-unstable-2026-10-22-lib
-[U.]  #020  ddcutil                         2.2.7 -> 3.0.2
-[U*]  #021  discover                        6.8.2 -> 6.8.3
-[U*]  #022  docker                          29.9.2 -> 29.9.3
-[U*]  #023  docker-compose                  5.7.0 -> 5.7.1
-[U.]  #024  docker-containerd               29.9.2 -> 29.9.3
-[U.]  #025  docker-runc                     29.9.2 -> 29.9.3
-[U.]  #026  docker-tini                     29.9.2 -> 29.9.3
-[U*]  #027  dolphin-emu                     2609a -> 2609b
-[U.]  #028  dotnet-runtime                  8.0.33 -> 8.0.34
-[U.]  #029  dotnet-runtime-wrapped          8.0.33 -> 8.0.34
-[U*]  #030  drkonqi                         6.8.2 -> 6.8.3
-[U.]  #031  electron                        43.8.3, 45.2.1 -> 45.3.4
-[U.]  #032  electron-unwrapped              43.8.3, 45.2.1 -> 45.3.4
-[U*]  #033  esphome                         2026.10.1 -> 2026.11.0
-[U.]  #034  extra-cmake-modules             6.31.0 -> 6.32.0
-[U*]  #035  fastfetch                       2.70.0, 2.70.0-man -> 2.71.0, 2.71.0-man
-[U.]  #036  fastfetch-unwrapped             2.70.0, 2.70.0-man -> 2.71.0, 2.71.0-man
-[U*]  #037  firefox                         159.0.1 -> 161.0-audio
-[U.]  #038  firefox-unwrapped               159.0.1 -> 161.0-audio
-[U*]  #039  flatpak-kcm                     6.8.2 -> 6.8.3
-[C*]  #040  frameworkintegration            5.116.0, 5.116.0-bin, 6.31.0 -> 5.116.0, 5.116.0-bin, 6.32.0
-[U.]  #041  freerdp                         3.32.2 -> 3.33.1
-[U*]  #042  fwupd                           2.1.9, 2.1.9-lib, 2.1.9-man -> 2.1.10, 2.1.10-lib, 2.1.10-man
-[U*]  #043  gnome-calculator                51.0 -> 51.1
-[U.]  #044  gnome-settings-daemon           51.0-gsettings-schemas -> 51.1-gsettings-schemas
-[U.]  #045  gtk-vnc                         1.5.0 -> 1.6.0
-[C.]  #046  gtksourceview                   3.24.11, 4.8.4, 5.21.0 -> 3.24.11, 4.8.4, 5.22.0
-[U.]  #047  initrd-linux                    7.3.3 -> 7.3.5
-[U*]  #048  kactivitymanagerd               6.8.2 -> 6.8.3
-[C.]  #049  karchive                        5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[C*]  #050  kauth                           5.116.0, 6.31.0 -> 5.116.0, 6.32.0
-[C.]  #051  kbookmarks                      5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U*]  #052  kcmutils                        6.31.0 -> 6.32.0
-[C.]  #053  kcodecs                         5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U.]  #054  kcolorscheme                    6.31.0, 6.31.0-dev -> 6.32.0, 6.32.0-dev
-[C.]  #055  kcompletion                     5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[C*]  #056  kconfig                         5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[C.]  #057  kconfigwidgets                  5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U.]  #058  kcontacts                       6.31.0 -> 6.32.0
-[C*]  #059  kcoreaddons                     5.116.0, 5.116.0-bin, 6.31.0, 6.31.0-dev -> 5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev
-[C.]  #060  kcrash                          5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[C.]  #061  kdbusaddons                     5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U*]  #062  kde-cli-tools                   6.8.2 -> 6.8.3
-[U*]  #063  kde-gtk-config                  6.8.2 -> 6.8.3
-[U.]  #064  kdeclarative                    6.31.0 -> 6.32.0
-[U.]  #065  kdecoration                     6.8.2 -> 6.8.3
-[U*]  #066  kded                            6.31.0 -> 6.32.0
-[U*]  #067  kdeplasma-addons                6.8.2 -> 6.8.3
-[U.]  #068  kdesu                           6.31.0 -> 6.32.0
-[C.]  #069  kdnssd                          5.116.0, 6.31.0 -> 5.116.0, 6.32.0
-[C.]  #070  kdoctools                       5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U*]  #071  kfilemetadata                   6.31.0 -> 6.32.0
-[C.]  #072  kglobalaccel                    5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U*]  #073  kglobalacceld                   6.8.2 -> 6.8.3
-[C*]  #074  kguiaddons                      5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U.]  #075  kholidays                       6.31.0 -> 6.32.0
-[C.]  #076  ki18n                           5.116.0, 5.116.0-bin, 6.31.0, 6.31.0-dev -> 5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev
-[C*]  #077  kiconthemes                     5.116.0, 5.116.0-bin, 6.31.0, 6.31.0-dev -> 5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev
-[U.]  #078  kidletime                       6.31.0 -> 6.32.0
-[U*]  #079  kimageformats                   6.31.0 -> 6.32.0
-[U*]  #080  kinfocenter                     6.8.2 -> 6.8.3
-[C*]  #081  kio                             5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U.]  #082  kirigami                        6.31.0 -> 6.32.0
-[U.]  #083  kirigami-addons                 1.16.0 -> 1.16.1
-[U.]  #084  kitemmodels                     6.31.0 -> 6.32.0
-[C.]  #085  kitemviews                      5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[C.]  #086  kjobwidgets                     5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U*]  #087  kmenuedit                       6.8.2 -> 6.8.3
-[C.]  #088  knewstuff                       5.116.0, 5.116.0-bin, 6.31.0 -> 5.116.0, 5.116.0-bin, 6.32.0
-[U*]  #089  knighttime                      6.8.2 -> 6.8.3
-[C.]  #090  knotifications                  5.116.0, 5.116.0-bin, 6.31.0, 6.31.0-dev -> 5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev
-[U.]  #091  knotifyconfig                   6.31.0 -> 6.32.0
-[C*]  #092  kpackage                        5.116.0, 6.31.0 -> 5.116.0, 6.32.0
-[U.]  #093  kparts                          6.31.0, 6.31.0-dev -> 6.32.0, 6.32.0-dev
-[U.]  #094  kpeople                         6.31.0 -> 6.32.0
-[U.]  #095  kpipewire                       6.8.2 -> 6.8.3
-[U.]  #096  kpty                            6.31.0 -> 6.32.0
-[U.]  #097  kquickcharts                    6.31.0 -> 6.32.0
-[U*]  #098  krdp                            6.8.2 -> 6.8.3
-[U.]  #099  krunner                         6.31.0 -> 6.32.0
-[U*]  #100  kscreen                         6.8.2 -> 6.8.3
-[U*]  #101  kscreenlocker                   6.8.2 -> 6.8.3
-[C*]  #102  kservice                        5.116.0, 5.116.0-bin, 6.31.0, 6.31.0-dev -> 5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev
-[U.]  #103  kstatusnotifieritem             6.31.0, 6.31.0-dev -> 6.32.0, 6.32.0-dev
-[U.]  #104  ksvg                            6.31.0 -> 6.32.0
-[U*]  #105  ksystemstats                    6.8.2 -> 6.8.3
-[U*]  #106  ktexteditor                     6.31.0 -> 6.32.0
-[U.]  #107  ktexttemplate                   6.31.0 -> 6.32.0
-[C.]  #108  ktextwidgets                    5.116.0, 5.116.0-bin, 6.31.0, 6.31.0-dev -> 5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev
-[U.]  #109  kunitconversion                 6.31.0 -> 6.32.0
-[U.]  #110  kuserfeedback                   6.31.0 -> 6.32.0
-[C*]  #111  kwallet                         5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U*]  #112  kwallet-pam                     6.8.2 -> 6.8.3
-[C.]  #113  kwayland                        5.116.0, 6.8.2 -> 5.116.0, 6.8.3
-[U*]  #114  kwayland-integration            6.8.2 -> 6.8.3
-[C.]  #115  kwidgetsaddons                  5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U*]  #116  kwin                            6.8.2 -> 6.8.3
-[C.]  #117  kwindowsystem                   5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U*]  #118  kwrited                         6.8.2 -> 6.8.3
-[C.]  #119  kxmlgui                         5.116.0, 6.31.0, 6.31.0-dev -> 5.116.0, 6.32.0, 6.32.0-dev
-[U.]  #120  layer-shell-qt                  6.8.2 -> 6.8.3
-[U.]  #121  lcevcdec                        4.3.0-lib -> 4.3.1-lib
-[U*]  #122  libkscreen                      6.8.2 -> 6.8.3
-[U*]  #123  libksysguard                    6.8.2 -> 6.8.3
-[U.]  #124  libnvme                         1.16.1 -> 1.16.2
-[U*]  #125  libplasma                       6.8.2 -> 6.8.3
-[U*]  #126  libreoffice                     26.8.0.3, 26.8.0.3-wrapped -> 26.8.3.1, 26.8.3.1-wrapped
-[U.]  #127  libslirp                        4.9.6 -> 4.9.7
-[U.]  #128  linux                           7.3.3, 7.3.3-modules x2 -> 7.3.5, 7.3.5-modules x2
-[U*]  #129  llama-cpp                       0.9.0 x2, 0.9.0-dev -> 1.0.0 x2, 1.0.0-dev
-[U*]  #130  mesa                            26.2.6 x2 -> 26.3.1 x2
-[U*]  #131  milou                           6.8.2 -> 6.8.3
-[U.]  #132  moby                            29.9.2 -> 29.9.3
-[U.]  #133  modemmanager-qt                 6.31.0 -> 6.32.0
-[U*]  #134  mtools                          4.0.49, 4.0.49-info, 4.0.49-man -> 4.0.50, 4.0.50-info, 4.0.50-man
-[U.]  #135  networkmanager-qt               6.31.0 -> 6.32.0
-[U.]  #136  nfs-utils                       3.1.1, 3.1.1-lib -> 3.2.1, 3.2.1-lib
-[U*]  #137  nh                              4.4.2 -> 4.5.0
-[U*]  #138  nix                             2.34.9 x2, 2.34.9-doc, 2.34.9-man -> 2.35.6 x2, 2.35.6-doc, 2.35.6-man
-[C.]  #139  nix-cmd                         2.34.9, 2.35, 2.35.3 -> 2.35, 2.35.6, 2.36.0
-[C.]  #140  nix-expr                        2.34.9, 2.35, 2.35.3 -> 2.35, 2.35.6, 2.36.0
-[C.]  #141  nix-fetchers                    2.34.9, 2.35, 2.35.3 -> 2.35, 2.35.6, 2.36.0
-[C.]  #142  nix-flake                       2.34.9, 2.35, 2.35.3 -> 2.35, 2.35.6, 2.36.0
-[C.]  #143  nix-main                        2.34.9, 2.35, 2.35.3 -> 2.35, 2.35.6, 2.36.0
-[U.]  #144  nix-manual                      2.34.9, 2.34.9-man -> 2.35.6, 2.35.6-man
-[U.]  #145  nix-nswrapper                   2.34.9 -> 2.35.6
-[C.]  #146  nix-store                       2.34.9, 2.35, 2.35.3 -> 2.34.9, 2.35, 2.35.6, 2.36.0
-[C.]  #147  nix-util                        2.34.9, 2.35, 2.35.3 -> 2.34.9, 2.35, 2.35.6, 2.36.0
-[U.]  #148  nixos-system-nixos              26.11.20261107.f4a03c0 -> 26.11.20261121.2786a2a
-[U.]  #149  noto-fonts                      2026.10.01 -> 2026.11.01
-[C.]  #150  nss                             3.125, 3.125-dev, 3.125-man, 3.132 -> 3.125, 3.125-dev, 3.125-man, 3.133
-[U*]  #151  obsidian                        1.15.0 -> 1.15.1
-[U*]  #152  ocean-sound-theme               6.8.2 -> 6.8.3
-[U.]  #153  openconnect                     9.12-unstable-2025-11-03 -> 9.21
-[C.]  #154  openjdk                         8u504-b01, 8u504-b01-jre, 17.0.20.1+1, 21.0.13.0.2+1 x2, 25.0.5.0.3+1 -> 8u512-b09, 8u512-b09-jre, 17.0.21.0.3+1, 21.0.13.0.2+1 x2, 25.0.5.0.3+1
-[U*]  #155  orca                            51.0 -> 51.1
-[U.]  #156  oxygen-icons                    6.31.0 -> 6.32.0
-[U*]  #157  plasma-activities               6.8.2 -> 6.8.3
-[U.]  #158  plasma-activities-stats         6.8.2 -> 6.8.3
-[U*]  #159  plasma-browser-integration      6.8.2 -> 6.8.3
-[U*]  #160  plasma-desktop                  6.8.2 -> 6.8.3
-[U*]  #161  plasma-integration              6.8.2, 6.8.2-qt5 -> 6.8.3, 6.8.3-qt5
-[U*]  #162  plasma-keyboard                 6.8.2 -> 6.8.3
-[U.]  #163  plasma-nano                     6.8.2 -> 6.8.3
-[U*]  #164  plasma-nm                       6.8.2 -> 6.8.3
-[U*]  #165  plasma-pa                       6.8.2 -> 6.8.3
-[U.]  #166  plasma-sdk                      6.8.2 -> 6.8.3
-[U*]  #167  plasma-systemmonitor            6.8.2 -> 6.8.3
-[U*]  #168  plasma-workspace                6.8.2, 6.8.2-sessions -> 6.8.3, 6.8.3-sessions
-[U*]  #169  plasma-workspace-wallpapers     6.8.2 -> 6.8.3
-[U.]  #170  plasma5support                  6.8.2 -> 6.8.3
-[U*]  #171  polkit-kde-agent                1-6.8.2 -> 1-6.8.3
-[U.]  #172  poppler-glib                    26.10.0 -> 26.11.0
-[U.]  #173  poppler-qt6                     26.10.0 -> 26.11.0
-[U.]  #174  poppler-utils                   26.10.0 -> 26.11.0
-[U*]  #175  powerdevil                      6.8.2 -> 6.8.3
-[U*]  #176  print-manager                   6.8.2 -> 6.8.3
-[U.]  #177  prison                          6.31.0 -> 6.32.0
-[U*]  #178  proton-vpn                      4.16.5 -> 4.19.0
-[U.]  #179  purpose                         6.31.0 -> 6.32.0
-[U.]  #180  pv                              1.12.0 -> 1.12.7
-[U.]  #181  python3.14-aioesphomeapi        46.23.0 -> 46.27.0
-[U.]  #182  python3.14-esphome-glyphsets    0.2.0 -> 0.2.1
-[U.]  #183  python3.14-paho-mqtt            1.6.1 -> 2.2.0
-[U.]  #184  python3.14-proton-vpn-api-core  5.2.5 -> 6.1.1
-[U.]  #185  python3.14-unicodedata2         17.0.1 -> 18.0.0
-[U.]  #186  python3.14-zeroconf             0.151.5 -> 0.153.0
-[U*]  #187  qqc2-breeze-style               6.8.2 -> 6.8.3
-[U*]  #188  qqc2-desktop-style              6.31.0 -> 6.32.0
-[D.]  #189  qtwebengine                     6.140.0-rc -> 6.140.0
-[U*]  #190  rclone                          1.75.2, 1.75.2-man -> 1.76.0, 1.76.0-man
-[U*]  #191  restic                          0.19.1 -> 0.20.0
-[C*]  #192  solid                           5.116.0, 5.116.0-bin, 6.31.0, 6.31.0-dev -> 5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev
-[C.]  #193  sonnet                          5.116.0, 5.116.0-bin, 6.31.0, 6.31.0-dev -> 5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev
-[U*]  #194  spectacle                       6.8.2 -> 6.8.3
-[U.]  #195  sshfs-fuse                      3.7.6 -> 3.7.7
-[C.]  #196  syndication                     5.116.0, 6.31.0 -> 5.116.0, 6.32.0
-[C.]  #197  syntax-highlighting             5.116.0, 5.116.0-bin, 6.31.0 -> 5.116.0, 5.116.0-bin, 6.32.0
-[U*]  #198  systemsettings                  6.8.2 -> 6.8.3
-[U*]  #199  teams-for-linux                 2.29.0 -> 2.32.1
-[U*]  #200  teamspeak6-client               6.0.0-beta5 -> 6.0.0-beta5.1
-[U.]  #201  threadweaver                    6.31.0 -> 6.32.0
-[U*]  #202  thunderbird                     159.0 -> 160.0
-[U.]  #203  thunderbird-unwrapped           159.0 -> 160.0
-[U*]  #204  union                           6.8.2 -> 6.8.3
-[U.]  #205  unrar-free                      0.3.4 -> 0.4.0
-[U.]  #206  uriparser                       1.0.2 -> 1.0.3
-[U.]  #207  vscode                          1.144.0 -> 1.147.0
-[U*]  #208  wezterm                         0-unstable-2026-10-26 -> 0-unstable-2026-11-08
-[U*]  #209  xdg-desktop-portal-kde          6.8.2 -> 6.8.3
-[U*]  #210  xwayland                        24.1.14 -> 24.1.15
+[U*]  #01  aurorae                         6.8.3 -> 6.8.4
+[U*]  #02  bluedevil                       6.8.3 -> 6.8.4
+[C.]  #03  boost                           1.86.0, 1.88.0, 1.89.0, 1.91.0 -> 1.86.0, 1.88.0, 1.89.0, 1.91.0, 1.93.0-beta1
+[U*]  #04  breeze                          6.8.3, 6.8.3-qt5 -> 6.8.4, 6.8.4-qt5
+[U*]  #05  breeze-gtk                      6.8.3 -> 6.8.4
+[U*]  #06  carapace                        1.8.2 -> 1.8.5
+[U*]  #07  code                            1.148.0, 1.148.0-bwrap, 1.148.0-fhsenv-profile, 1.148.0-fhsenv-rootfs, 1.148.0-init -> 1.149.0, 1.149.0-bwrap, 1.149.0-fhsenv-profile, 1.149.0-fhsenv-rootfs, 1.149.0-init
+[U*]  #08  cpupower                        7.3.6 -> 7.3.8
+[U.]  #09  cubeb                           0-unstable-2026-10-22-lib -> 0-unstable-2026-11-25-lib
+[U*]  #10  discover                        6.8.3 -> 6.8.4
+[U*]  #11  docker                          29.9.3, 29.9.3-man -> 29.10.1, 29.10.1-man
+[U.]  #12  docker-containerd               29.9.3 -> 29.10.1
+[U.]  #13  docker-runc                     29.9.3 -> 29.10.1
+[U.]  #14  docker-tini                     29.9.3 -> 29.10.1
+[U*]  #15  drkonqi                         6.8.3 -> 6.8.4
+[C.]  #16  electron                        45.4.1 -> 43.8.12, 44.11.5, 45.4.1
+[C.]  #17  electron-unwrapped              45.4.1 -> 43.8.12, 44.11.5, 45.4.1
+[U*]  #18  esphome                         2026.11.0 -> 2026.11.2
+[U*]  #19  flatpak                         1.18.4, 1.18.4-doc, 1.18.4-man -> 1.18.6, 1.18.6-doc, 1.18.6-man
+[U*]  #20  flatpak-kcm                     6.8.3 -> 6.8.4
+[U.]  #21  google-fonts                    0-unstable-2026-11-08 -> 0-unstable-2026-11-26
+[U*]  #22  goverlay                        1.9.4, 1.9.4-man -> 2.0, 2.0-man
+[U.]  #23  initrd-linux                    7.3.6 -> 7.3.8
+[U*]  #24  kactivitymanagerd               6.8.3 -> 6.8.4
+[U*]  #25  kde-cli-tools                   6.8.3 -> 6.8.4
+[U*]  #26  kde-gtk-config                  6.8.3 -> 6.8.4
+[U.]  #27  kdecoration                     6.8.3 -> 6.8.4
+[U*]  #28  kdeplasma-addons                6.8.3 -> 6.8.4
+[U*]  #29  kglobalacceld                   6.8.3 -> 6.8.4
+[U*]  #30  kinfocenter                     6.8.3 -> 6.8.4
+[U.]  #31  kirigami-addons                 1.16.1 -> 1.16.2
+[U*]  #32  kmenuedit                       6.8.3 -> 6.8.4
+[U*]  #33  knighttime                      6.8.3 -> 6.8.4
+[U.]  #34  kpipewire                       6.8.3 -> 6.8.4
+[U*]  #35  krdp                            6.8.3 -> 6.8.4
+[U*]  #36  kscreen                         6.8.3 -> 6.8.4
+[U*]  #37  kscreenlocker                   6.8.3 -> 6.8.4
+[U*]  #38  ksystemstats                    6.8.3 -> 6.8.4
+[U*]  #39  kwallet-pam                     6.8.3 -> 6.8.4
+[C.]  #40  kwayland                        5.116.0, 6.8.3 -> 5.116.0, 6.8.4
+[U*]  #41  kwayland-integration            6.8.3 -> 6.8.4
+[U*]  #42  kwin                            6.8.3 -> 6.8.4
+[U*]  #43  kwrited                         6.8.3 -> 6.8.4
+[U.]  #44  layer-shell-qt                  6.8.3 -> 6.8.4
+[U*]  #45  libkscreen                      6.8.3 -> 6.8.4
+[U*]  #46  libksysguard                    6.8.3 -> 6.8.4
+[U*]  #47  libplasma                       6.8.3 -> 6.8.4
+[U.]  #48  libslirp                        4.9.7 -> 4.9.8
+[U.]  #49  linux                           7.3.6, 7.3.6-modules x2 -> 7.3.8, 7.3.8-modules x2
+[U*]  #50  llama-cpp                       1.1.0 x2, 1.1.0-dev -> 1.1.1 x2, 1.1.1-dev
+[U.]  #51  matio                           1.5.30 -> 1.6.0
+[U*]  #52  milou                           6.8.3 -> 6.8.4
+[U.]  #53  moby                            29.9.3 -> 29.10.1
+[U.]  #54  nixos-system-nixos              27.05.20261129.e713fda -> 27.05.20261206.f13cc22
+[U.]  #55  noto-fonts                      2026.11.01 -> 2026.12.01
+[U.]  #56  nsncd                           1.5.3 -> 1.6.0
+[U*]  #57  ocean-sound-theme               6.8.3 -> 6.8.4
+[U.]  #58  opencascade-occt                7.6.2 -> 8.0.1
+[U*]  #59  orca-slicer                     2.4.2 -> 2.5.3
+[U*]  #60  plasma-activities               6.8.3 -> 6.8.4
+[U.]  #61  plasma-activities-stats         6.8.3 -> 6.8.4
+[U*]  #62  plasma-browser-integration      6.8.3 -> 6.8.4
+[U*]  #63  plasma-desktop                  6.8.3 -> 6.8.4
+[U*]  #64  plasma-integration              6.8.3, 6.8.3-qt5 -> 6.8.4, 6.8.4-qt5
+[U*]  #65  plasma-keyboard                 6.8.3 -> 6.8.4
+[U.]  #66  plasma-nano                     6.8.3 -> 6.8.4
+[U*]  #67  plasma-nm                       6.8.3 -> 6.8.4
+[U*]  #68  plasma-pa                       6.8.3 -> 6.8.4
+[U.]  #69  plasma-sdk                      6.8.3 -> 6.8.4
+[U*]  #70  plasma-systemmonitor            6.8.3 -> 6.8.4
+[U*]  #71  plasma-workspace                6.8.3, 6.8.3-sessions -> 6.8.4, 6.8.4-sessions
+[U*]  #72  plasma-workspace-wallpapers     6.8.3 -> 6.8.4
+[U.]  #73  plasma5support                  6.8.3 -> 6.8.4
+[U*]  #74  polkit-kde-agent                1-6.8.3 -> 1-6.8.4
+[U*]  #75  powerdevil                      6.8.3 -> 6.8.4
+[U*]  #76  print-manager                   6.8.3 -> 6.8.4
+[U*]  #77  prismlauncher                   11.1.1 -> 12.0.0
+[U.]  #78  prismlauncher-unwrapped         11.1.1 -> 12.0.0
+[U*]  #79  proton-vpn                      4.19.1 -> 4.20.0
+[U*]  #80  protontricks                    1.15.1 -> 1.15.2
+[C.]  #81  python3                         3.14.10 x2, 3.14.10-env x7 -> 3.12.16, 3.14.10 x2, 3.14.10-env x7
+[U.]  #82  python3.14-dacite               1.9.2 -> 1.9.3
+[U.]  #83  python3.14-proton-vpn-api-core  6.1.1 -> 6.2.0
+[U*]  #84  qqc2-breeze-style               6.8.3 -> 6.8.4
+[U.]  #85  rootlesskit                     2.3.6 -> 3.4.0
+[U.]  #86  slirp4netns                     1.3.7 -> 1.3.8
+[U*]  #87  smartgit                        26.1.059 -> 26.2.027
+[U*]  #88  spectacle                       6.8.3 -> 6.8.4
+[U*]  #89  systemsettings                  6.8.3 -> 6.8.4
+[U.]  #90  unifont                         18.0.01, 18.0.01-bin, 18.0.01-man -> 18.0.02, 18.0.02-bin, 18.0.02-man
+[U*]  #91  union                           6.8.3 -> 6.8.4
+[U*]  #92  vesktop                         1.6.9 -> 1.7.2
+[U.]  #93  vips                            8.18.7 -> 8.18.8
+[U.]  #94  vscode                          1.148.0 -> 1.149.0
+[U*]  #95  wezterm                         0-unstable-2026-11-20 -> 0-unstable-2026-11-29
+[U*]  #96  xdg-desktop-portal-kde          6.8.3 -> 6.8.4
+[U.]  #97  zfs-user                        2.4.4 -> 2.4.5
 Added packages:
-[A.]  #1  cgif        0.5.4
-[A+]  #2  colord-kde  26.08.3
-[A.]  #3  level-zero  1.34.0
-[A.]  #4  libdicom    1.3.0
-[A.]  #5  matio       1.5.30
-[A.]  #6  mimalloc    3.5.3
-[A.]  #7  openslide   4.0.1
-[A.]  #8  vips        8.18.7
+[A.]  #1  assimp                       6.0.5-lib
+[A.]  #2  libdatachannel               0.25.0
+[A+]  #3  openlogi                     0.9.0
+[A.]  #4  unit-openlogi-agent.service  <none>
+[A.]  #5  uv                           0.13.10
 Removed packages:
-[R.]  #1  nh-unwrapped  4.4.2
-Closure size: 2927 -> 2935 (625 paths added, 617 paths removed, delta +8, disk usage -159.2MiB).
+[R.]  #1  libz  1.2.8.2025.03.07
+Closure size: 2900 -> 2910 (346 paths added, 336 paths removed, delta +10, disk usage +1.1GiB).
