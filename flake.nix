@@ -35,14 +35,13 @@
           # Make pkgsForModules available to modules as an extra arg.
           # Do NOT try to set nixpkgs.pkgs here.
           specialArgs = {
-            inherit pkgsForModules maccel;
+            inherit pkgsForModules maccel openlogi;
           };
 
           modules = [
             ./configuration.nix
             ./modules/maccel.nix
-            { disabledModules = [ "programs/openlogi.nix" ]; }
-            openlogi.nixosModules.default
+            ./modules/openlogi.nix
             # preload-ng.nixosModules.default
             # {
             #   services.preload-ng.enable = true;

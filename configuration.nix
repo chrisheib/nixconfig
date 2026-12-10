@@ -899,11 +899,6 @@
     enable = true;
   };
 
-  programs.openlogi = {
-    enable = true;
-    launchAtLogin = true;
-  };
-
   # programs.vscode = {
   #   enable = true;
   #   defaultEditor = true;
