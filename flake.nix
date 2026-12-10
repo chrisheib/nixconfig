@@ -7,6 +7,10 @@
     flake-utils.url = "github:numtide/flake-utils";
     # preload-ng.url = "github:miguel-b-p/preload-ng";
     maccel.url = "github:chrisheib/maccel/fix/nixos-kernel-module-install";
+    openlogi = {
+      url = "github:AprilNEA/OpenLogi?dir=packaging";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -15,6 +19,7 @@
       # preload-ng,
       maccel,
       nixpkgs,
+      openlogi,
       ...
     }:
     let
@@ -36,6 +41,7 @@
           modules = [
             ./configuration.nix
             ./modules/maccel.nix
+            openlogi.nixosModules.default
             # preload-ng.nixosModules.default
             # {
             #   services.preload-ng.enable = true;

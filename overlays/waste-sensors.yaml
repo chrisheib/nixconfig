@@ -1,0 +1,60 @@
+template:
+  - trigger_variables:
+      # Replace this with the exact entity ID in Home Assistant > Developer Tools > States.
+      calendar_id: calendar.zweckverband_abfallwirtschaft_region_hannover
+    triggers:
+      - trigger: homeassistant
+        event: start
+      - trigger: time_pattern
+        minutes: "/30"
+    actions:
+      - action: calendar.get_events
+        target:
+          entity_id: "{{ calendar_id }}"
+        data:
+          start_date_time: "{{ today_at('00:00') }}"
+          duration:
+            days: 366
+        response_variable: agenda
+        continue_on_error: true
+    sensor:
+      - name: Eink Abholung Plastik
+        unique_id: eink_abholung_plastik
+        availability: "{{ agenda is defined and calendar_id in agenda }}"
+        state: >
+          {% set events = agenda.get(calendar_id, {}).get('events', []) %}
+          {% set matches = events | selectattr('summary', 'eq', 'Leichtverpackungen') | sort(attribute='start') | list %}
+          {% if matches %}
+            {% set start = matches[0].start | string %}
+            {{ start if start | length == 10 else as_local(as_datetime(start)).date().isoformat() }}
+          {% else %}unknown{% endif %}
+      - name: Eink Abholung Bio
+        unique_id: eink_abholung_bio
+        availability: "{{ agenda is defined and calendar_id in agenda }}"
+        state: >
+          {% set events = agenda.get(calendar_id, {}).get('events', []) %}
+          {% set matches = events | selectattr('summary', 'eq', 'Bioabfall') | sort(attribute='start') | list %}
+          {% if matches %}
+            {% set start = matches[0].start | string %}
+            {{ start if start | length == 10 else as_local(as_datetime(start)).date().isoformat() }}
+          {% else %}unknown{% endif %}
+      - name: Eink Abholung Hausmuell
+        unique_id: eink_abholung_hausmuell
+        availability: "{{ agenda is defined and calendar_id in agenda }}"
+        state: >
+          {% set events = agenda.get(calendar_id, {}).get('events', []) %}
+          {% set matches = events | selectattr('summary', 'eq', 'Restabfall') | sort(attribute='start') | list %}
+          {% if matches %}
+            {% set start = matches[0].start | string %}
+            {{ start if start | length == 10 else as_local(as_datetime(start)).date().isoformat() }}
+          {% else %}unknown{% endif %}
+      - name: Eink Abholung Papier
+        unique_id: eink_abholung_papier
+        availability: "{{ agenda is defined and calendar_id in agenda }}"
+        state: >
+          {% set events = agenda.get(calendar_id, {}).get('events', []) %}
+          {% set matches = events | selectattr('summary', 'eq', 'Papier') | sort(attribute='start') | list %}
+          {% if matches %}
+            {% set start = matches[0].start | string %}
+            {{ start if start | length == 10 else as_local(as_datetime(start)).date().isoformat() }}
+          {% else %}unknown{% endif %}

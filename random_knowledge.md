@@ -57,3 +57,5 @@ growisofs -dvd-compat -Z /dev/sr0=movie_pal.iso
 # Obsidian empty window
 https://github.com/NixOS/nixpkgs/issues/578970
 rm -rf "$HOME/.config/obsidian/"{Cache,Code\ Cache,GPUCache}
+
+TZ="CET-1CEST,M3.5.0,M10.5.0/3" %command% --nologo

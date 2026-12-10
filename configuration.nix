@@ -329,7 +329,7 @@
       gcp = "() {cd /etc/nixos && git add . && git commit -m \"Generation $(cur): $1\" && git push}";
       gcp_prepare = "() {cd /etc/nixos && git add . && git commit -m \"Prepare $1\"}";
       cur = "sudo nix-env --list-generations --profile /nix/var/nix/profiles/system | grep current | cut -d \" \" -f 2";
-      up = "cd /etc/nixos && nfl && nh os build /etc/nixos -- --impure && nvd diff /run/current-system ./result | tee /etc/nixos/nixdiff.txt && cat /etc/nixos/nixdiff.txt";
+      up = "cd /etc/nixos && nfl && nh os build /etc/nixos -- --impure --option extra-sandbox-paths /run/media/stschiff/D/ccache && nvd diff /run/current-system ./result | tee /etc/nixos/nixdiff.txt && cat /etc/nixos/nixdiff.txt";
       gc = "nh clean all --keep 5 --keep-since 7d --quiet && fixicons";
       # https://github.com/NixOS/nixpkgs/issues/308252#issuecomment-2543048917
       fixicons = "sed -i 's/file:\\/\\/\\/nix\\/store\\/[^\\/]*\\/share\\/applications\\//applications:/gi' ~/.config/plasma-org.kde.plasma.desktop-appletsrc && systemctl restart --user plasma-plasmashell && echo 'Iconfix!\n\n'";
@@ -375,7 +375,7 @@
       cores = 24; # threads per build job https://search.nixos.org/options?channel=unstable&show=nix.settings.cores&query=nix.settings
       max-jobs = 6; # parallel build jobs https://search.nixos.org/options?channel=unstable&show=nix.settings.max-jobs&query=nix.settings
       extra-sandbox-paths = [ "/run/media/stschiff/D/ccache" ];
-      auto-optimise-store = true; # automatically optimize the Nix store after builds
+      auto-optimise-store = false;
     };
     # nixPath = [
     # "nixpkgs=/home/stschiff/projects/nixpkgs"
@@ -897,6 +897,11 @@
 
   programs.nh = {
     enable = true;
+  };
+
+  programs.openlogi = {
+    enable = true;
+    launchAtLogin = true;
   };
 
   # programs.vscode = {

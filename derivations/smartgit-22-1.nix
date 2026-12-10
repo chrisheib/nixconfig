@@ -19,7 +19,7 @@ stdenv.mkDerivation (finalAttrs: {
   version = "22.1.8";
 
   src = fetchurl {
-    url = "https://download.smartgit.dev/smartgit/archive/smartgit-linux-22_1_8.tar.gz";
+    url = "https://download.smartgit.dev/smartgit/smartgit-linux-22_1_8.tar.gz";
     hash = "sha256-5AMy8QsWBsACKSWOoJRVtKu7vvYS11gEqH/1qTfGUzU=";
   };
 

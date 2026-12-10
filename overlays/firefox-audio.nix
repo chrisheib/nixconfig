@@ -1,7 +1,12 @@
 final: prev:
 let
   ccacheDir = "/run/media/stschiff/D/ccache";
-  firefoxAudioUnwrapped = (prev.firefox-unwrapped.override { enableDebugSymbols = false; }).overrideAttrs (old: {
+  firefoxAudioUnwrapped = (prev.firefox-unwrapped.override {
+    enableDebugSymbols = false;
+    enablePGO = false;
+    enableLTO = false;
+    enableCrashReporter = false;
+  }).overrideAttrs (old: {
     version = "161.0-audio";
     nativeBuildInputs = (old.nativeBuildInputs or [ ]) ++ [ final.ccache ];
     configureFlags = (old.configureFlags or [ ]) ++ [ "--with-ccache=${final.ccache}/bin/ccache" ];
