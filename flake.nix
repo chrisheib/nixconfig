@@ -41,6 +41,7 @@
           modules = [
             ./configuration.nix
             ./modules/maccel.nix
+            { disabledModules = [ "programs/openlogi.nix" ]; }
             openlogi.nixosModules.default
             # preload-ng.nixosModules.default
             # {
