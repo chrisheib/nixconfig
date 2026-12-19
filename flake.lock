@@ -55,11 +55,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796541329,
-        "narHash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE=",
-        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "lastModified": 1797460341,
+        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1137158.f13cc2263db2/nixexprs.tar.xz"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.xz"
       },
       "original": {
         "type": "tarball",
@@ -75,11 +75,11 @@
       },
       "locked": {
         "dir": "packaging",
-        "lastModified": 1796826870,
-        "narHash": "sha256-xnlhsstMOkfkufTIly0rhKhEl2QUcibaYQaOmYtkw6k=",
+        "lastModified": 1796877173,
+        "narHash": "sha256-Vv0eLzeBNHSdY9bvV3u4TsNxv6vFgdhfDcmLtnxdk3U=",
         "owner": "AprilNEA",
         "repo": "OpenLogi",
-        "rev": "a222d2b0e8069ae501a6eac9bc4fb8ff058c298c",
+        "rev": "6b64b209868fa2aa52d3ecbf0236407bdbd591f2",
         "type": "github"
       },
       "original": {

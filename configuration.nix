@@ -619,7 +619,16 @@
 
     vesktop # change autostart Exec to: Exec=sleep 5  && vesktop
     # teamspeak3
-    teamspeak6-client
+    (if lib.versionOlder teamspeak6-client.version "6.0.0-beta5.3" then
+      teamspeak6-client.overrideAttrs (finalAttrs: {
+        version = "6.0.0-beta5.3";
+        src = fetchurl {
+          url = "https://files.teamspeak-services.com/pre_releases/client/${finalAttrs.version}/teamspeak-client.tar.xz";
+          hash = "sha256-huSjPe8suSKbhvvaNLsRKYVfu76YcM6oIUGZFL83jTU=";
+        };
+      })
+    else
+      teamspeak6-client)
     alsa-utils # amixer
     # pamixer
 
