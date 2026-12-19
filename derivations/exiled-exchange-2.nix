@@ -5,13 +5,22 @@
 }:
 
 let
-  version = "0.15.8";
+  # version = "0.15.8";
+  # pname = "Exiled-Exchange-2";
+  # # nurl https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v0.15.7/Exiled-Exchange-2-0.15.7.AppImage
+  # src = fetchurl {
+  #   url = "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v${version}/Exiled-Exchange-2-${version}.AppImage";
+  #   hash = "sha256-xmEvKJkRFJokzOa/6qRqT4+QKfnfjIoAfqP+oDqyxH8=";
+  # };
+
+  release = builtins.fromJSON (
+    builtins.readFile (
+      builtins.fetchurl "https://api.github.com/repos/Kvan7/Exiled-Exchange-2/releases/latest"
+    )
+  );
+  version = lib.removePrefix "v" release.tag_name;
   pname = "Exiled-Exchange-2";
-  # nurl https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v0.15.7/Exiled-Exchange-2-0.15.7.AppImage
-  src = fetchurl {
-    url = "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v${version}/Exiled-Exchange-2-${version}.AppImage";
-    hash = "sha256-xmEvKJkRFJokzOa/6qRqT4+QKfnfjIoAfqP+oDqyxH8=";
-  };
+  src = builtins.fetchurl "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/${release.tag_name}/${pname}-${version}.AppImage";
 
   appimageContents = appimageTools.extract { inherit pname version src; };
 in
