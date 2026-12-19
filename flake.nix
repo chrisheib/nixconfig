@@ -5,6 +5,10 @@
     # nixpkgs.url = "https://flakehub.com/f/DeterminateSystems/nixpkgs-weekly/0.1";
     nixpkgs.url = "tarball+https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz";
     flake-utils.url = "github:numtide/flake-utils";
+    firefox-beta = {
+      url = "github:nix-community/flake-firefox-nightly";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # preload-ng.url = "github:miguel-b-p/preload-ng";
     maccel.url = "github:chrisheib/maccel/fix/nixos-kernel-module-install";
     openlogi = {
@@ -17,6 +21,7 @@
     {
       # self,
       # preload-ng,
+      firefox-beta,
       maccel,
       nixpkgs,
       openlogi,
@@ -35,7 +40,7 @@
           # Make pkgsForModules available to modules as an extra arg.
           # Do NOT try to set nixpkgs.pkgs here.
           specialArgs = {
-            inherit pkgsForModules maccel openlogi;
+            inherit pkgsForModules firefox-beta maccel openlogi;
           };
 
           modules = [

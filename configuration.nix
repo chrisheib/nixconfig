@@ -9,6 +9,7 @@
   config,
   pkgs,
   lib,
+  firefox-beta,
   ...
 }:
 # let
@@ -32,7 +33,6 @@
     overlays = [
       # (import /etc/nixos/overlays/plain-pkgs.nix)
       # (import ./overlays/ccache.nix config)
-      (import ./overlays/firefox-audio.nix)
       (import ./overlays/steam-desktop.nix)
       # (import ./overlays/coreutils/cureutils-sighup.nix)
       # (import ./overlays/plasma-workspace.nix)
@@ -361,6 +361,8 @@
       trusted-users = root stschiff
     '';
     settings = {
+      extra-substituters = [ "https://nixpkgs-wayland.cachix.org" ];
+      extra-trusted-public-keys = [ "nixpkgs-wayland.cachix.org-1:3lwxaILxMRkVhehr5StQprHdEo4IrE8sRho9R9HOLYA=" ];
       system-features = [
         "gccarch-znver4"
         "gccarch-znver5"
@@ -868,15 +870,11 @@
 
   programs.firefox = {
     enable = true;
+    package = firefox-beta.packages.${pkgs.stdenv.hostPlatform.system}.firefox-beta-bin;
     nativeMessagingHosts.packages = [ pkgs.kdePackages.plasma-browser-integration ];
-    preferences = {
-      "media.audio_engine" = "signalsmith-stretch";
-    };
-    preferencesStatus = "default";
     # nativeMessagingHosts.packages = [
     #   pkgs.kdePackages.kdeconnect-kde
     # ];
-    # package = pkgs.firefox;
     # https://github.com/TLATER/dotfiles/blob/master/nixos-modules/nvidia/default.nix
     # preferences = {
     #   "gfx.webrender.all" = true;
