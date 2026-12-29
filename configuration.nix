@@ -24,6 +24,7 @@
   imports = [
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
+    ./modules/brother-scanner.nix
     ./orca.nix
   ];
 
@@ -834,28 +835,8 @@
     llama-cpp-rocm # start on demand: scripts/start-llama-server.sh
     llama-swap # multi-model proxy: scripts/start-llama-swap.sh
 
-    # scanner
-    simple-scan
-    sane-backends
-
     bubblewrap
   ];
-
-  hardware.sane = {
-    enable = true;
-    netConf = "192.168.2.229";
-    # extraBackends = [ pkgs.sane-backends ];
-  };
-
-  environment.etc."sane.d/net.conf" = {
-    text = "${config.hardware.sane.netConf}\n";
-    mode = "0644";
-  };
-
-  environment.etc."sane.d/dll.conf" = {
-    text = "net\n";
-    mode = "0644";
-  };
 
   # Enable GNOME settings manager
   programs.dconf.enable = true;
