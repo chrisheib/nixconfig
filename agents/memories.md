@@ -8,6 +8,10 @@
 - Verify without switching: `nix eval --impure --raw .#nixosConfigurations.nixos.config.system.build.toplevel.drvPath`.
 - New files need `git add -N` before the flake can see them.
 
+- The agent sandbox sees a trimmed `/etc`. For `scanimage`, set `SANE_CONFIG_DIR=/run/current-system/etc/sane.d`,
+  `LD_PRELOAD=<libredirect>/lib/libredirect.so` and `NIX_REDIRECTS=/etc/opt=/run/current-system/etc/opt`.
+- `systemctl --user` and `journalctl --user` do work.
+
 ## Scanner (Brother ADS-1300, 04f9:0706)
 - Setup lives in `modules/brother-scanner.nix`; needs brscan5, it is not driverless (vendor-specific USB interfaces).
 - Upload target: ssh alias `minischiff`, `/home/schiff/docker/paperless/consume`.

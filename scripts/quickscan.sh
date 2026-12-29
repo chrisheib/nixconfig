@@ -4,8 +4,6 @@
 local_dir="$HOME/Documents/scan"
 remote_host="minischiff"
 remote_dir="/home/schiff/docker/paperless/consume"
-# Pages with a smaller share of dark pixels than this are considered blank.
-blank_threshold="0.0005"
 
 notify() {
   echo "$1: $2"
@@ -26,32 +24,20 @@ trap 'rm -rf "$work"' EXIT
 device=$(scanimage --formatted-device-list='%d%n' | grep -m1 '^brother5:') ||
   fail "No Brother scanner found. Is it plugged in and open?"
 
-# Source names differ between models, so ask the driver for the duplex one.
-source_name=$(scanimage --device-name="$device" --help |
-  sed -n 's/^ *--source //p' |
-  sed 's/ \[[^]]*\]$//' |
-  tr '|' '\n' |
-  grep -i -m1 'duplex') || fail "The scanner reports no duplex source."
-
 notify "Quickscan" "Scanning..."
 scanimage --device-name="$device" \
-  --source="$source_name" \
+  --source="Automatic Document Feeder(center aligned,Duplex)" \
   --mode="True Gray" \
   --resolution=300 \
-  -x 210 -y 297 \
+  --AutoDocumentSize=yes \
+  --AutoDeskew=yes \
+  --SkipBlankPage=yes \
   --format=jpeg \
   --batch="$work/page%03d.jpg" ||
   fail "Scanning failed. Is there paper in the feeder?"
 
-pages=()
-for page in "$work"/page*.jpg; do
-  [ -e "$page" ] || continue
-  # The border is cut off first, as scan edges often contain shadows.
-  ink=$(magick "$page" -shave 3%x3% -threshold 65% -format '%[fx:1-mean]' info:)
-  if awk -v ink="$ink" -v min="$blank_threshold" 'BEGIN { exit !(ink >= min) }'; then
-    pages+=("$page")
-  fi
-done
+shopt -s nullglob
+pages=("$work"/page*.jpg)
 [ "${#pages[@]}" -gt 0 ] || fail "All scanned pages are blank."
 
 mkdir -p "$local_dir"

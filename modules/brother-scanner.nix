@@ -5,10 +5,7 @@ let
     name = "quickscan";
     runtimeInputs = with pkgs; [
       coreutils
-      gawk
       gnugrep
-      gnused
-      imagemagick
       img2pdf
       libnotify
       openssh
