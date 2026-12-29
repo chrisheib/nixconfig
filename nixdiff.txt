@@ -1,240 +1,249 @@
 <<< /run/current-system
 >>> result
 Version changes:
-[U*]  #001  Exiled-Exchange                 2-0.15.8, 2-0.15.8-bwrap, 2-0.15.8-extracted, 2-0.15.8-fhsenv-profile, 2-0.15.8-fhsenv-rootfs, 2-0.15.8-init -> 2-1.0.104, 2-1.0.104-bwrap, 2-1.0.104-extracted, 2-1.0.104-fhsenv-profile, 2-1.0.104-fhsenv-rootfs, 2-1.0.104-init
-[U.]  #002  ada                             4.0.0 -> 4.1.1
-[U*]  #003  alejandra                       4.1.0 -> 5.0.0
-[U*]  #004  ark                             26.08.3 -> 26.12.0
-[C.]  #005  attica                          5.116.0, 6.32.0 -> 5.116.0, 6.33.0
-[U.]  #006  aws-lc                          5.14.0 -> 5.15.0
-[U*]  #007  backrest                        1.14.1 -> 1.15.1
-[U*]  #008  baloo                           6.32.0 -> 6.33.0
-[U*]  #009  baloo-widgets                   26.08.3 -> 26.12.0
-[U*]  #010  bluez-qt                        6.32.0 -> 6.33.0
-[C.]  #011  boost                           1.86.0, 1.88.0, 1.89.0, 1.91.0, 1.93.0-beta1 -> 1.86.0, 1.88.0, 1.91.0, 1.93.0
-[C*]  #012  breeze-icons                    5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[U*]  #013  carapace                        1.8.5 -> 1.8.6
-[U*]  #014  code                            1.149.0, 1.149.0-bwrap, 1.149.0-fhsenv-profile, 1.149.0-fhsenv-rootfs, 1.149.0-init -> 1.150.0, 1.150.0-bwrap, 1.150.0-fhsenv-profile, 1.150.0-fhsenv-rootfs, 1.150.0-init
-[U*]  #015  colord-kde                      26.08.3 -> 26.12.0
-[U*]  #016  cpupower                        7.3.8 -> 7.3.9
-[U.]  #017  cubeb                           0-unstable-2026-11-25-lib -> 0-unstable-2026-12-03-lib
-[U.]  #018  dhcpcd                          10.5.2 -> 10.5.3
-[U*]  #019  docker-compose                  5.8.0 -> 5.8.1
-[U*]  #020  dolphin                         26.08.3 -> 26.12.0
-[U*]  #021  dolphin-plugins                 26.08.3 -> 26.12.0
-[U*]  #022  elisa                           26.08.3 -> 26.12.0
-[U*]  #023  esphome                         2026.11.2 -> 2026.11.3
-[U.]  #024  expat                           2.10.0 x2, 2.10.0-dev -> 2.11.0 x2, 2.11.0-dev
-[U.]  #025  extra-cmake-modules             6.32.0 -> 6.33.0
-[U*]  #026  fastfetch                       2.71.0, 2.71.0-man -> 2.72.0, 2.72.0-man
-[U.]  #027  fastfetch-unwrapped             2.71.0, 2.71.0-man -> 2.72.0, 2.72.0-man
-[C.]  #028  ffmpeg                          7.1.5-data, 7.1.5-lib, 8.1.3-data, 8.1.3-lib, 9.0.2-data, 9.0.2-lib -> 7.1.6-data, 7.1.6-lib, 8.1.3-data, 8.1.3-lib, 9.0.2-data, 9.0.2-lib
-[U*]  #029  ffmpegthumbs                    26.08.3 -> 26.12.0
-[C.]  #030  firefox-policies.json           <none> -> <none> x2
-[U.]  #031  fmt                             12.2.0 x2 -> 12.2.1 x2
-[U*]  #032  fontconfig                      2.18.3 x2, 2.18.3-bin, 2.18.3-dev, 2.18.3-lib x2 -> 2.18.4 x2, 2.18.4-bin, 2.18.4-dev, 2.18.4-lib x2
-[C*]  #033  frameworkintegration            5.116.0, 5.116.0-bin, 6.32.0 -> 5.116.0, 5.116.0-bin, 6.33.0
-[U.]  #034  freerdp                         3.33.1 -> 3.34.0
-[U.]  #035  getconf-glibc                   2.44-57 -> 2.44-79
-[U*]  #036  getent-glibc                    2.44-57 -> 2.44-79
-[U*]  #037  glibc                           2.44-57 x2, 2.44-57-bin x2, 2.44-57-dev, 2.44-57-getent -> 2.44-79 x2, 2.44-79-bin x2, 2.44-79-dev, 2.44-79-getent
-[U*]  #038  glibc-locales                   2.44-57 x3 -> 2.44-79 x3
-[U.]  #039  glibc-multi                     2.44-57, 2.44-57-bin -> 2.44-79, 2.44-79-bin
-[U.]  #040  gnuplot                         6.0.5 -> 6.0.6
-[U.]  #041  gnutls                          3.8.13 x2, 3.8.13-bin, 3.8.13-dev -> 3.8.14 x2, 3.8.14-bin, 3.8.14-dev
-[U.]  #042  gtk-vnc                         1.6.0 -> 1.6.1
-[U*]  #043  gwenview                        26.08.3 -> 26.12.0
-[U.]  #044  hdrhistogram_c                  0.11.10 -> 0.12.1
-[U.]  #045  imagemagick                     7.1.2-36 -> 7.1.2-37
-[U.]  #046  initrd-linux                    7.3.8 -> 7.3.9
-[U.]  #047  kaccounts-integration           26.08.3 -> 26.12.0
-[C.]  #048  karchive                        5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[U*]  #049  kate                            26.08.3 -> 26.12.0
-[C*]  #050  kauth                           5.116.0, 6.32.0 -> 5.116.0, 6.33.0
-[C.]  #051  kbookmarks                      5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[U*]  #052  kcmutils                        6.32.0 -> 6.33.0
-[C.]  #053  kcodecs                         5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[U.]  #054  kcolorscheme                    6.32.0, 6.32.0-dev -> 6.33.0, 6.33.0-dev
-[C.]  #055  kcompletion                     5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[C*]  #056  kconfig                         5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[C.]  #057  kconfigwidgets                  5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[U.]  #058  kcontacts                       6.32.0 -> 6.33.0
-[C*]  #059  kcoreaddons                     5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev -> 5.116.0, 5.116.0-bin, 6.33.0, 6.33.0-dev
-[C.]  #060  kcrash                          5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[C.]  #061  kdbusaddons                     5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[U*]  #062  kde-inotify-survey              26.08.3 -> 26.12.0
-[U.]  #063  kdeclarative                    6.32.0 -> 6.33.0
-[U*]  #064  kdeconnect-kde                  26.08.3 -> 26.12.0
-[U*]  #065  kded                            6.32.0 -> 6.33.0
-[U.]  #066  kdegraphics-mobipocket          26.08.3 -> 26.12.0
-[U*]  #067  kdegraphics-thumbnailers        26.08.3 -> 26.12.0
-[U.]  #068  kdesu                           6.32.0 -> 6.33.0
-[C.]  #069  kdnssd                          5.116.0, 6.32.0 -> 5.116.0, 6.33.0
-[C.]  #070  kdoctools                       5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[U*]  #071  kfilemetadata                   6.32.0 -> 6.33.0
-[C.]  #072  kglobalaccel                    5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[C*]  #073  kguiaddons                      5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[U*]  #074  khelpcenter                     26.08.3 -> 26.12.0
-[U.]  #075  kholidays                       6.32.0 -> 6.33.0
-[C.]  #076  ki18n                           5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev -> 5.116.0, 5.116.0-bin, 6.33.0, 6.33.0-dev
-[C*]  #077  kiconthemes                     5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev -> 5.116.0, 5.116.0-bin, 6.33.0, 6.33.0-dev
-[U.]  #078  kidletime                       6.32.0 -> 6.33.0
-[U*]  #079  kimageformats                   6.32.0 -> 6.33.0
-[C*]  #080  kio                             5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[U*]  #081  kio-admin                       26.08.3 -> 26.12.0
-[U*]  #082  kio-extras                      26.08.3 -> 26.12.0
-[U.]  #083  kirigami                        6.32.0 -> 6.33.0
-[U.]  #084  kitemmodels                     6.32.0 -> 6.33.0
-[C.]  #085  kitemviews                      5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[C.]  #086  kjobwidgets                     5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[C.]  #087  knewstuff                       5.116.0, 5.116.0-bin, 6.32.0 -> 5.116.0, 5.116.0-bin, 6.33.0
-[C.]  #088  knotifications                  5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev -> 5.116.0, 5.116.0-bin, 6.33.0, 6.33.0-dev
-[U.]  #089  knotifyconfig                   6.32.0 -> 6.33.0
-[U*]  #090  konsole                         26.08.3 -> 26.12.0
-[C*]  #091  kpackage                        5.116.0, 6.32.0 -> 5.116.0, 6.33.0
-[U.]  #092  kparts                          6.32.0, 6.32.0-dev -> 6.33.0, 6.33.0-dev
-[U.]  #093  kpeople                         6.32.0 -> 6.33.0
-[U*]  #094  kpmcore                         26.08.3 -> 26.12.0
-[U.]  #095  kpty                            6.32.0 -> 6.33.0
-[U.]  #096  kquickcharts                    6.32.0 -> 6.33.0
-[U.]  #097  krunner                         6.32.0 -> 6.33.0
-[U.]  #098  ksanecore                       26.08.3 -> 26.12.0
-[C*]  #099  kservice                        5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev -> 5.116.0, 5.116.0-bin, 6.33.0, 6.33.0-dev
-[U.]  #100  kstatusnotifieritem             6.32.0, 6.32.0-dev -> 6.33.0, 6.33.0-dev
-[U.]  #101  ksvg                            6.32.0 -> 6.33.0
-[U*]  #102  ktexteditor                     6.32.0 -> 6.33.0
-[U.]  #103  ktexttemplate                   6.32.0 -> 6.33.0
-[C.]  #104  ktextwidgets                    5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev -> 5.116.0, 5.116.0-bin, 6.33.0, 6.33.0-dev
-[U*]  #105  kunifiedpush                    26.08.3 -> 26.12.0
-[U.]  #106  kunitconversion                 6.32.0 -> 6.33.0
-[U.]  #107  kuserfeedback                   6.32.0 -> 6.33.0
-[C*]  #108  kwallet                         5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[U*]  #109  kwalletmanager                  26.08.3 -> 26.12.0
-[C.]  #110  kwidgetsaddons                  5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[C.]  #111  kwindowsystem                   5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[C.]  #112  kxmlgui                         5.116.0, 6.32.0, 6.32.0-dev -> 5.116.0, 6.33.0, 6.33.0-dev
-[C.]  #113  libXNVCtrl                      390.157, 620.73.04 -> 390.157, 620.85.02
-[U.]  #114  libffi                          3.8.0 x2, 3.8.0-dev -> 3.8.1 x2, 3.8.1-dev
-[U.]  #115  libfontenc                      1.1.9 -> 1.1.10
-[U.]  #116  libinput                        1.31.3 -> 1.33.0
-[U.]  #117  libkdcraw                       26.08.3 -> 26.12.0
-[U.]  #118  libkexiv2                       26.08.3 -> 26.12.0
-[U.]  #119  libseccomp                      2.6.1-lib -> 2.6.2-lib
-[U.]  #120  libwacom                        2.20.0 -> 2.20.1
-[U.]  #121  libxfont_2                      2.0.9 -> 2.0.10
-[U.]  #122  libyaml                         0.2.5 x2 -> 0.2.6 x2
-[U.]  #123  linux                           7.3.8, 7.3.8-modules x2 -> 7.3.9, 7.3.9-modules x2
-[U*]  #124  linux-pam                       1.7.2, 1.7.2-doc, 1.7.2-man -> 1.7.3, 1.7.3-doc, 1.7.3-man
-[U.]  #125  live555                         2026.01.12 -> 2026.12.04
-[U*]  #126  llama-swap                      268 -> 280
-[U*]  #127  mesa                            26.3.1 x2 -> 26.3.2 x2
-[U.]  #128  modemmanager-qt                 6.32.0 -> 6.33.0
-[U.]  #129  nbytes                          0.1.4 -> 0.1.5
-[U.]  #130  networkmanager-qt               6.32.0 -> 6.33.0
-[C.]  #131  nix-cmd                         2.35, 2.35.6, 2.36.0 -> 2.35, 2.35.6, 2.36.1
-[C.]  #132  nix-expr                        2.35, 2.35.6, 2.36.0 -> 2.35, 2.35.6, 2.36.1
-[C.]  #133  nix-fetchers                    2.35, 2.35.6, 2.36.0 -> 2.35, 2.35.6, 2.36.1
-[C.]  #134  nix-flake                       2.35, 2.35.6, 2.36.0 -> 2.35, 2.35.6, 2.36.1
-[C.]  #135  nix-main                        2.35, 2.35.6, 2.36.0 -> 2.35, 2.35.6, 2.36.1
-[C.]  #136  nix-store                       2.34.9, 2.35, 2.35.6, 2.36.0 -> 2.34.9, 2.35, 2.35.6, 2.36.1
-[C.]  #137  nix-util                        2.34.9, 2.35, 2.35.6, 2.36.0 -> 2.34.9, 2.35, 2.35.6, 2.36.1
-[U.]  #138  nixos-system-nixos              27.05.20261206.f13cc22 -> 27.05.20261216.23bf328
-[C.]  #139  nss                             3.125.1, 3.125.1-dev, 3.125.1-man, 3.133 -> 3.125.1, 3.125.1-dev, 3.125.1-man, 3.135
-[U*]  #140  ntfs3g                          2026.9.28, 2026.9.28-doc, 2026.9.28-man -> 2026.11.30, 2026.11.30-doc, 2026.11.30-man
-[U*]  #141  okular                          26.08.3 -> 26.12.0
-[U.]  #142  openexr                         3.5.2 -> 3.5.4
-[U.]  #143  oxygen-icons                    6.32.0 -> 6.33.0
-[U*]  #144  partitionmanager                26.08.3 -> 26.12.0
-[U*]  #145  pipewire                        1.6.11 x2, 1.6.11-dev, 1.6.11-doc, 1.6.11-man -> 1.6.12 x2, 1.6.12-dev, 1.6.12-doc, 1.6.12-man
-[U.]  #146  prison                          6.32.0 -> 6.33.0
-[U*]  #147  protonplus                      0.6.8 -> 0.6.10
-[U.]  #148  purpose                         6.32.0 -> 6.33.0
-[U.]  #149  python3.14-aioesphomeapi        46.27.0 -> 46.33.0
-[U.]  #150  python3.14-bitstring            4.3.1 -> 5.0.0
-[U.]  #151  python3.14-dnspython            2.9.0 -> 2.9.2
-[U.]  #152  python3.14-proton-vpn-api-core  6.2.0 -> 6.3.0
-[U.]  #153  python3.14-pyyaml               6.0.3 -> 6.0.4
-[U.]  #154  python3.14-yt-dlp-ejs           0.8.0 -> 0.9.0
-[U.]  #155  python3.14-zeroconf             0.153.0 -> 0.154.0
-[U*]  #156  qqc2-desktop-style              6.32.0 -> 6.33.0
-[U*]  #157  qrca                            26.08.3 -> 26.12.0
-[U.]  #158  qt5compat                       6.12.0, 6.12.0-dev -> 6.12.1, 6.12.1-dev
-[C*]  #159  qtbase                          5.15.19, 5.15.19-bin, 6.12.0, 6.12.0-dev, 6.12.0-only-plugins-qml -> 5.15.19, 5.15.19-bin, 6.12.1, 6.12.1-dev, 6.12.1-only-plugins-qml
-[U.]  #160  qtconnectivity                  6.12.0 -> 6.12.1
-[C.]  #161  qtdeclarative                   5.15.19, 5.15.19-bin, 6.12.0, 6.12.0-dev -> 5.15.19, 5.15.19-bin, 6.12.1, 6.12.1-dev
-[U.]  #162  qtgraphs                        6.12.0 -> 6.12.1
-[U*]  #163  qtimageformats                  6.12.0 -> 6.12.1
-[U.]  #164  qtlanguageserver                6.12.0, 6.12.0-dev -> 6.12.1, 6.12.1-dev
-[U.]  #165  qtlocation                      6.12.0 -> 6.12.1
-[U.]  #166  qtmultimedia                    6.12.0 -> 6.12.1
-[U.]  #167  qtnetworkauth                   6.12.0 -> 6.12.1
-[U.]  #168  qtpositioning                   6.12.0 -> 6.12.1
-[U.]  #169  qtquick3d                       6.12.0 -> 6.12.1
-[U.]  #170  qtquicktimeline                 6.12.0 -> 6.12.1
-[U.]  #171  qtsensors                       6.12.0 -> 6.12.1
-[U.]  #172  qtserialport                    6.12.0 -> 6.12.1
-[U.]  #173  qtshadertools                   6.12.0, 6.12.0-dev -> 6.12.1, 6.12.1-dev
-[U.]  #174  qtspeech                        6.12.0 -> 6.12.1
-[C*]  #175  qtsvg                           5.15.19, 5.15.19-bin, 6.12.0, 6.12.0-dev -> 5.15.19, 5.15.19-bin, 6.12.1, 6.12.1-dev
-[C*]  #176  qttools                         5.15.19, 5.15.19-bin, 6.12.0 -> 5.15.19, 5.15.19-bin, 6.12.1
-[C.]  #177  qttranslations                  5.15.19, 6.12.0 -> 5.15.19, 6.12.1
-[U*]  #178  qtvirtualkeyboard               6.12.0 -> 6.12.1
-[C*]  #179  qtwayland                       5.15.19, 5.15.19-bin, 6.12.0 -> 5.15.19, 5.15.19-bin, 6.12.1
-[U.]  #180  qtwebchannel                    6.12.0 -> 6.12.1
-[U.]  #181  qtwebsockets                    6.12.0 -> 6.12.1
-[U.]  #182  qtwebview                       6.12.0 -> 6.12.1
-[U*]  #183  rclone                          1.76.0, 1.76.0-man -> 1.76.1, 1.76.1-man
-[U.]  #184  rdma-core                       65.0 -> 66.0
-[U.]  #185  s2n-tls                         1.7.12 -> 1.7.14
-[U*]  #186  shadow                          4.20.3, 4.20.3-man, 4.20.3-su -> 4.20.4, 4.20.4-man, 4.20.4-su
-[U*]  #187  skanpage                        26.08.3 -> 26.12.0
-[U*]  #188  smartgit                        26.2.027 -> 26.2.030
-[C*]  #189  solid                           5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev -> 5.116.0, 5.116.0-bin, 6.33.0, 6.33.0-dev
-[C.]  #190  sonnet                          5.116.0, 5.116.0-bin, 6.32.0, 6.32.0-dev -> 5.116.0, 5.116.0-bin, 6.33.0, 6.33.0-dev
-[U.]  #191  sqlite                          3.54.0 x2, 3.54.0-bin, 3.54.0-dev -> 3.54.1 x2, 3.54.1-bin, 3.54.1-dev
-[U*]  #192  starship                        1.27.0 -> 1.28.0
-[U.]  #193  strongswan                      6.1.0 -> 6.2.0
-[C.]  #194  syndication                     5.116.0, 6.32.0 -> 5.116.0, 6.33.0
-[C.]  #195  syntax-highlighting             5.116.0, 5.116.0-bin, 6.32.0 -> 5.116.0, 5.116.0-bin, 6.33.0
-[U*]  #196  teams-for-linux                 2.33.1 -> 2.34.0
-[U*]  #197  teamspeak6-client               6.0.0-beta5.1 -> 6.0.0-beta5.3
-[U.]  #198  tesseract                       5.5.4 -> 5.5.5
-[U.]  #199  thin-provisioning-tools         1.3.2 -> 1.3.4
-[U.]  #200  threadweaver                    6.32.0 -> 6.33.0
-[U*]  #201  thunderbird                     161.0 -> 162.0
-[U.]  #202  thunderbird-unwrapped           161.0 -> 162.0
-[U.]  #203  tomlplusplus                    3.4.0 -> 3.5.1
-[U*]  #204  transmission                    4.1.4 -> 4.1.5
-[U*]  #205  unrar                           7.3.2 -> 7.3.3
-[U*]  #206  upower                          1.91.5 -> 1.91.6
-[U.]  #207  uv                              0.13.10 -> 0.13.13
-[U.]  #208  vips                            8.18.8 -> 8.19.0
-[U.]  #209  vscode                          1.149.0 -> 1.150.0
-[U*]  #210  wezterm                         0-unstable-2026-11-29 -> 0-unstable-2026-12-10
-[U*]  #211  wireplumber                     0.5.19, 0.5.19-doc -> 0.5.21, 0.5.21-doc
-[U*]  #212  wpa_supplicant                  2.12 -> 2.12.2
-[U.]  #213  xen                             4.22.0 -> 4.22.1
-[U*]  #214  xwayland                        24.1.15 -> 26.1.0
-[U*]  #215  yt-dlp                          2026.11.23 x2, 2026.11.23-doc, 2026.11.23-man -> 2026.12.12 x2, 2026.12.12-doc, 2026.12.12-man
-[U*]  #216  zstd                            1.5.7 x2, 1.5.7-bin, 1.5.7-dev, 1.5.7-man -> 1.6.0 x2, 1.6.0-bin, 1.6.0-dev, 1.6.0-man
+[U*]  #001  alejandra                       5.0.0 -> 6.1.0
+[U.]  #002  audit                           4.2.1-lib x2 -> 4.2.2-lib x2
+[U.]  #003  aws-c-auth                      1.0.0 -> 1.1.0
+[U.]  #004  aws-c-common                    1.0.0 -> 1.0.7
+[U.]  #005  aws-c-http                      1.0.0 -> 1.3.1
+[U.]  #006  aws-c-io                        1.0.0 -> 1.1.4
+[U.]  #007  aws-c-mqtt                      1.0.0 -> 1.1.5
+[U.]  #008  aws-c-s3                        1.1.2 -> 1.5.3
+[U.]  #009  aws-c-sdkutils                  1.0.0 -> 1.0.1
+[U.]  #010  aws-lc                          5.15.0 -> 5.16.0, 5.16.0-bin, 5.16.0-dev
+[U.]  #011  bcachefs-tools                  1.39.7 -> 1.40.2
+[U*]  #012  bind                            9.20.31-host, 9.20.31-lib, 9.20.31-man -> 9.20.32-host, 9.20.32-lib, 9.20.32-man
+[U.]  #013  binutils                        2.46, 2.46-lib -> 2.46.1, 2.46.1-lib
+[U.]  #014  binutils-wrapper                2.46 x2 -> 2.46.1 x2
+[U*]  #015  bottom                          0.15.0 -> 0.16.0
+[U.]  #016  cmake                           4.5.0 -> 4.5.1
+[U*]  #017  code                            1.150.0, 1.150.0-bwrap, 1.150.0-fhsenv-profile, 1.150.0-fhsenv-rootfs, 1.150.0-init -> 1.151.1, 1.151.1-bwrap, 1.151.1-fhsenv-profile, 1.151.1-fhsenv-rootfs, 1.151.1-init
+[U*]  #018  cpupower                        7.3.9 -> 7.4
+[U.]  #019  cryptsetup                      2.8.8 -> 2.8.9
+[U.]  #020  cubeb                           0-unstable-2026-12-03-lib -> 0-unstable-2026-12-10-lib
+[U*]  #021  cups                            2.4.20, 2.4.20-dev, 2.4.20-lib x2, 2.4.20-man -> 2.4.21, 2.4.21-dev, 2.4.21-lib x2, 2.4.21-man
+[U*]  #022  curl                            8.23.0 x4, 8.23.0-bin x3, 8.23.0-man x2 -> 8.24.0 x4, 8.24.0-bin x3, 8.24.0-man x2
+[C*]  #023  dbus                            1, 1.16.4 x2, 1.16.4-dev, 1.16.4-doc, 1.16.4-lib x2, 1.16.4-man -> 1, 1.16.6 x2, 1.16.6-dev, 1.16.6-doc, 1.16.6-lib x2, 1.16.6-man
+[C.]  #024  dns-root-data                   2025-04-14 x2 -> 2025-04-14
+[U*]  #025  docker                          29.10.1, 29.10.1-man -> 29.10.2, 29.10.2-man
+[U.]  #026  docker-containerd               29.10.1 -> 29.10.2
+[U.]  #027  docker-runc                     29.10.1 -> 29.10.2
+[U.]  #028  docker-tini                     29.10.1 -> 29.10.2
+[U.]  #029  dotnet-runtime                  10.0.15 -> 10.0.16
+[U.]  #030  dotnet-runtime-wrapped          10.0.15 -> 10.0.16
+[U.]  #031  dragon-media-backend            0.90.1 -> 0.91.0
+[C.]  #032  electron                        43.8.12, 44.11.5, 45.4.1 -> 43.10.1, 44.13.3, 45.8.2
+[C.]  #033  electron-unwrapped              43.8.12, 44.11.5, 45.4.1 -> 43.10.1, 44.13.3, 45.8.2
+[U.]  #034  elfutils                        0.195 x2, 0.195-bin -> 0.196 x2, 0.196-bin
+[U*]  #035  esphome                         2026.11.3 -> 2026.12.1
+[U.]  #036  f2fs-tools                      1.16.0, 1.16.0-lib -> 1.17.0, 1.17.0-lib
+[U.]  #037  fdk-aac                         2.0.3 x2 -> 3.0.0 x2
+[C.]  #038  ffmpeg                          7.1.6-data, 7.1.6-lib, 8.1.3-data, 8.1.3-lib, 9.0.2-data, 9.0.2-lib -> 7.1.6-data, 7.1.6-lib, 8.1.4-data, 8.1.4-lib, 9.1-data, 9.1-lib
+[U*]  #039  ffmpeg-full                     9.0.2-bin, 9.0.2-data, 9.0.2-doc, 9.0.2-lib, 9.0.2-man -> 9.1-bin, 9.1-data, 9.1-doc, 9.1-lib, 9.1-man
+[C.]  #040  ffmpeg-headless                 8.1.3-data, 8.1.3-lib, 9.0.2-bin, 9.0.2-data x2, 9.0.2-lib x2 -> 8.1.4-data, 8.1.4-lib, 9.1-bin, 9.1-data x2, 9.1-lib x2
+[U*]  #041  firefox-beta-bin                163.0b6 -> 163.0b7
+[U.]  #042  firefox-beta-bin-unwrapped      163.0b6 -> 163.0b7
+[U.]  #043  fluidsynth                      2.5.6 -> 2.6.3
+[U.]  #044  freerdp                         3.34.0 -> 3.35.0
+[U*]  #045  freetype                        2.14.3 x2, 2.14.3-dev -> 2.15.0 x2, 2.15.0-dev
+[U*]  #046  gawk                            5.4.1 x2, 5.4.1-info, 5.4.1-man -> 5.4.2 x2, 5.4.2-info, 5.4.2-man
+[U.]  #047  gdb-host-cpu-only               17.2 -> 18.1
+[U.]  #048  getconf-glibc                   2.44-79 -> 2.44-94
+[U*]  #049  getent-glibc                    2.44-79 -> 2.44-94
+[U.]  #050  ghostscript-with-X              10.08.0, 10.08.0-fonts -> 10.08.1, 10.08.1-fonts
+[U.]  #051  glib-networking                 2.90.0 -> 2.90.1
+[U*]  #052  glibc                           2.44-79 x2, 2.44-79-bin x2, 2.44-79-dev, 2.44-79-getent -> 2.44-94 x2, 2.44-94-bin x2, 2.44-94-dev, 2.44-94-getent
+[U*]  #053  glibc-locales                   2.44-79 x3 -> 2.44-94 x3
+[U.]  #054  glibc-multi                     2.44-79, 2.44-79-bin -> 2.44-94, 2.44-94-bin
+[C.]  #055  gobject-introspection           1.86.0 x2, 1.86.0-dev -> 1.86.0 x2
+[C.]  #056  gobject-introspection-wrapped   1.86.0, 1.86.0-dev -> 1.86.0
+[U*]  #057  goverlay                        2.0, 2.0-man -> 2.1.1, 2.1.1-man
+[U.]  #058  hdf5-cpp                        1.14.6 -> 2.3.0
+[U.]  #059  hidapi                          0.15.0 -> 0.16.0
+[U.]  #060  hunspell                        1.7.5 -> 1.7.6
+[U.]  #061  hwdata                          0.413 x2 -> 0.414 x2
+[U.]  #062  hwloc                           2.15.0-lib -> 2.16.0-lib
+[U.]  #063  ijs                             10.08.0 -> 10.08.1
+[U.]  #064  imagemagick                     7.1.2-37 -> 7.1.2-38
+[U.]  #065  inetutils                       2.7 -> 2.8
+[U.]  #066  initrd-linux                    7.3.9 -> 7.4
+[U*]  #067  kmod                            31 x2, 31-lib x2, 31-man -> 34.2 x2, 34.2-lib, 34.2-man
+[U*]  #068  lact                            0.10.1 -> 0.10.2
+[U.]  #069  lcevcdec                        4.3.1-lib -> 4.3.2-lib
+[U.]  #070  lerc                            4.3.0 x2, 4.3.0-dev -> 4.3.1 x2, 4.3.1-dev
+[U.]  #071  libaom                          3.15.2 x2 -> 3.15.3 x2
+[U.]  #072  libblake3                       1.8.7 -> 1.8.8
+[U.]  #073  libcerf                         3.9 -> 3.10
+[U.]  #074  libdeflate                      1.26 x2 -> 1.27 x2
+[C.]  #075  libdisplay-info                 0.3.0, 0.4.0 x2 -> 0.4.0 x2
+[U.]  #076  libdovi                         3.3.1 -> 3.4.0
+[U.]  #077  libdvdnav                       6.1.1 x2 -> 7.0.0 x2
+[U.]  #078  libdvdread                      7.0.1 x2 -> 7.1.1 x2
+[U.]  #079  libedit                         20260508-3.1 -> 20260512-3.1 x2
+[U.]  #080  libffi                          3.8.1 x2, 3.8.1-dev -> 3.8.3 x2, 3.8.3-dev
+[U.]  #081  libgcrypt                       1.12.4-lib -> 1.12.5-lib
+[C.]  #082  libid3tag                       0.16.4 -> 0.16.4 x2
+[U.]  #083  libinput                        1.33.0 -> 1.33.1
+[U.]  #084  libipt                          2.2 -> 2.2.1
+[U.]  #085  libmicrohttpd                   1.0.10 -> 1.0.11
+[U.]  #086  libmodplug                      0.8.9.0 -> 0.8.9.2
+[U.]  #087  libpq                           18.7 -> 19.0
+[U.]  #088  librist                         0.2.11 x2 -> 0.2.20 x2
+[U.]  #089  libslirp                        4.9.8 -> 4.9.9
+[U.]  #090  libsodium                       1.0.22-unstable-2026-11-07 -> 1.0.22-unstable-2026-11-26
+[C.]  #091  libunwind                       1.8.3 x2 -> 1.8.3 x2, 1.10.0-rc2
+[U.]  #092  libusb-compat                   0.1.8 -> 0.1.9
+[U.]  #093  linux                           7.3.9, 7.3.9-modules x2 -> 7.4, 7.4-modules x2
+[U.]  #094  linux-firmware                  20261124-zstd -> 20261224-zstd
+[U*]  #095  linux-pam                       1.7.3, 1.7.3-doc, 1.7.3-man -> 1.7.4, 1.7.4-doc, 1.7.4-man
+[U*]  #096  llama-cpp                       1.1.1 x2, 1.1.1-dev -> 1.2.0 x2, 1.2.0-dev
+[U.]  #097  llhttp                          9.4.4 -> 9.5.0
+[C.]  #098  llvm                            21.1.8-lib x2, 22.0.0-rocm, 22.0.0-rocm-lib -> 22.0.0-rocm, 22.0.0-rocm-lib, 23.1.7-lib x2
+[U.]  #099  lz4                             1.10.0-lib x2 -> 1.11.1-lib x2
+[U*]  #100  man-db                          2.13.1, 2.13.1-doc -> 2.13.3, 2.13.3-doc
+[U.]  #101  mbedtls                         3.6.7 x2 -> 3.6.8 x2
+[U.]  #102  mercurial                       7.2.2 -> 7.2.6
+[U*]  #103  mesa                            26.3.2 x2 -> 26.3.3 x2
+[U.]  #104  mesa-libgbm                     26.1.3 x2 -> 26.3.1 x2
+[U.]  #105  miniupnpc                       2.3.3 -> 2.3.5
+[U.]  #106  moby                            29.10.1 -> 29.10.2
+[U.]  #107  mupdf                           1.28.5, 1.28.5-bin -> 1.28.7, 1.28.7-bin
+[U*]  #108  nano                            9.3, 9.3-doc, 9.3-info, 9.3-man -> 9.4, 9.4-doc, 9.4-info, 9.4-man
+[U.]  #109  nerd-fonts-jetbrains-mono       3.5.0+2.304 -> 3.5.1+2.304
+[U.]  #110  nettle                          3.10.2 x2, 3.10.2-dev -> 4.0 x2, 4.0-dev
+[U.]  #111  nghttp2                         1.70.0-lib x2 -> 1.71.0-lib x2
+[C.]  #112  ngtcp2                          1.26.0 x3 -> 1.26.0 x2, 1.27.0
+[U*]  #113  nix                             2.35.6 x2, 2.35.6-doc, 2.35.6-man -> 2.35.6+1 x2, 2.35.6+1-doc, 2.35.6+1-man
+[C.]  #114  nix-cmd                         2.35, 2.35.6, 2.36.1 -> 2.35, 2.35.6+1, 2.36.1+1
+[U*]  #115  nix-direnv                      3.2.0 -> 4.0.0
+[C.]  #116  nix-expr                        2.35, 2.35.6, 2.36.1 -> 2.35, 2.35.6+1, 2.36.1+1
+[C.]  #117  nix-fetchers                    2.35, 2.35.6, 2.36.1 -> 2.35, 2.35.6+1, 2.36.1+1
+[C.]  #118  nix-flake                       2.35, 2.35.6, 2.36.1 -> 2.35, 2.35.6+1, 2.36.1+1
+[C.]  #119  nix-main                        2.35, 2.35.6, 2.36.1 -> 2.35, 2.35.6+1, 2.36.1+1
+[U.]  #120  nix-manual                      2.35.6, 2.35.6-man -> 2.35.6+1, 2.35.6+1-man
+[U.]  #121  nix-nswrapper                   2.35.6 -> 2.35.6+1
+[C.]  #122  nix-store                       2.34.9, 2.35, 2.35.6, 2.36.1 -> 2.34.9+2, 2.35, 2.35.6+1, 2.36.1+1
+[C.]  #123  nix-util                        2.34.9, 2.35, 2.35.6, 2.36.1 -> 2.34.9+2, 2.35, 2.35.6+1, 2.36.1+1
+[U.]  #124  nixos-system-nixos              27.05.20261216.23bf328 -> 27.05.20261228.c4761e9
+[U.]  #125  nodejs                          24.22.3 -> 26.15.1
+[U.]  #126  nodejs-slim                     24.22.3, 24.22.3-corepack, 24.22.3-npm -> 26.15.1, 26.15.1-npm
+[U.]  #127  nspr                            4.40, 4.40-dev -> 4.41, 4.41-dev
+[U*]  #128  ntfs3g                          2026.11.30, 2026.11.30-doc, 2026.11.30-man -> 2026.12.17, 2026.12.17-doc, 2026.12.17-man
+[U.]  #129  numactl                         2.0.18 x2 -> 2.0.19 x2
+[U.]  #130  openapv                         1.1.2.0 x2 -> 1.1.3.0 x2
+[C.]  #131  opencore-amr                    0.1.6 -> 0.1.6 x2
+[U.]  #132  opencv                          4.13.0 -> 4.14.0
+[U.]  #133  openh264                        2.6.0 -> 2.7.0
+[U.]  #134  openssl                         3.5.9 x2, 3.5.9-bin, 3.5.9-dev, 3.5.9-man -> 3.5.10 x2, 3.5.10-bin, 3.5.10-dev, 3.5.10-man
+[U.]  #135  openvpn                         2.6.23 -> 2.6.24
+[U.]  #136  openvswitch                     4.0.0 -> 4.0.1
+[U.]  #137  patchelf                        0.15.2 -> 0.19.3
+[U.]  #138  pcsclite                        2.5.3-lib -> 2.5.4-lib
+[C.]  #139  platformio                      6.2.0 x3, 6.2.0-bwrap, 6.2.0-fhsenv-profile, 6.2.0-fhsenv-rootfs, 6.2.0-init, 6.2.0-udev -> 6.2.0 x2, 6.2.0-bwrap, 6.2.0-fhsenv-profile, 6.2.0-fhsenv-rootfs, 6.2.0-init, 6.2.0-udev
+[U.]  #140  protobuf                        36.2, 36.2-dev, 36.2-lib, 36.2-proto -> 37.0, 37.0-dev, 37.0-lib, 37.0-proto
+[U*]  #141  proton-vpn                      4.20.0 -> 4.22.0
+[U.]  #142  psqlodbc                        18.00.0006 -> 18.00.0008
+[U.]  #143  publicsuffix-list               0-unstable-2026-10-22 x2 -> 0-unstable-2026-12-01 x2
+[C.]  #144  python3                         3.12.16, 3.14.10 x2, 3.14.10-env x7 -> 3.12.16, 3.14.11 x2, 3.14.11-env x6
+[U.]  #145  python3.14-annotated-types      0.7.0 -> 0.8.0
+[U.]  #146  python3.14-anyio                4.15.1 -> 4.16.0
+[U.]  #147  python3.14-bcrypt               5.0.0 -> 5.1.0
+[U.]  #148  python3.14-charset-normalizer   3.5.1 -> 3.5.2
+[U.]  #149  python3.14-dbus-python          1.4.0, 1.4.0-dev -> 1.5.1, 1.5.1-dev
+[U.]  #150  python3.14-filelock             4.2.4 -> 4.3.3
+[U.]  #151  python3.14-fonttools            4.63.0 -> 4.66.0
+[U.]  #152  python3.14-idna                 3.20 -> 3.21
+[U.]  #153  python3.14-jaraco-context       6.1.0 -> 6.1.2
+[U.]  #154  python3.14-markdown             3.11.3 -> 3.11.4
+[U.]  #155  python3.14-marshmallow          3.26.1 -> 4.4.0
+[U.]  #156  python3.14-more-itertools       11.1.0 -> 11.2.1
+[U.]  #157  python3.14-multidict            6.7.1 -> 7.2.1
+[U.]  #158  python3.14-platformdirs         4.11.3 -> 4.14.5
+[U.]  #159  python3.14-propcache            0.5.2 -> 0.5.4
+[U.]  #160  python3.14-protobuf             7.36.2 -> 7.37.0
+[U.]  #161  python3.14-proton-vpn-api-core  6.3.0 -> 7.0.0
+[U.]  #162  python3.14-pycairo              1.29.0 -> 1.29.2
+[U.]  #163  python3.14-pycares              5.0.1 -> 5.2.1
+[U.]  #164  python3.14-pycryptodomex        3.24.1 -> 4.6.0
+[U.]  #165  python3.14-pydantic             2.13.4 -> 2.14.4
+[U.]  #166  python3.14-pydantic-core        2.46.4 -> 2.50.5
+[U.]  #167  python3.14-python-dateutil      2.9.0.post0 -> 4.0.0
+[U.]  #168  python3.14-python-discovery     1.6.4 -> 1.9.0
+[U.]  #169  python3.14-sentry-sdk           2.70.0 -> 2.74.0
+[U.]  #170  python3.14-setuptools           83.0.0 -> 84.2.1
+[U.]  #171  python3.14-starlette            1.7.0 -> 1.10.0
+[U.]  #172  python3.14-urllib3              2.7.0 -> 2.8.0
+[U.]  #173  python3.14-uvicorn              0.51.0 -> 0.54.0
+[U.]  #174  python3.14-virtualenv           21.14.12 -> 21.15.2
+[U.]  #175  python3.14-websockets           17.0.1 -> 17.4
+[U.]  #176  python3.14-wheel                0.47.0 -> 0.48.0
+[U.]  #177  qpdf                            12.4.2-lib -> 12.4.3-lib
+[U.]  #178  qtwebengine                     6.140.0 -> 6.140.1
+[U.]  #179  re2                             2025-11-05 -> 2026-12-08
+[U*]  #180  ruff                            0.17.4 -> 0.17.6
+[U*]  #181  rustup                          1.29.3 -> 1.29.4
+[U.]  #182  samba                           4.25.1 -> 4.25.4
+[U.]  #183  sdl3                            3.4.20-lib x2 -> 3.4.22-lib x2
+[U.]  #184  simdutf                         9.3.3 -> 9.4.0
+[U.]  #185  sox                             14.4.2-unstable-2021-05-09-lib x2 -> 14.9.0.1-lib x2
+[U*]  #186  starship                        1.28.0 -> 1.28.1
+[U.]  #187  svt-av1                         4.1.0 x2 -> 4.3.1 x2
+[C.]  #188  systemd-minimal                 262.2 x2 -> 262.2
+[C.]  #189  taglib                          1.13.1, 2.2.1 -> 1.13.1, 2.3.2
+[U.]  #190  talloc                          2.5.0 -> 2.6.0
+[U*]  #191  teams-for-linux                 2.34.0 -> 2.35.1
+[U.]  #192  tesseract                       5.5.5 -> 5.5.6
+[U.]  #193  tevent                          0.17.2 -> 0.17.4
+[U.]  #194  thin-provisioning-tools         1.3.4 -> 1.3.5
+[U.]  #195  tomlplusplus                    3.5.1 -> 3.5.2
+[U.]  #196  tpm2-tss                        4.2.2 -> 4.2.3
+[U.]  #197  unbound                         1.26.2-lib x2 -> 1.26.3-lib
+[U.]  #198  usbutils                        019, 019-man -> 020, 020-man
+[C.]  #199  util-linux-minimal              2.42.4, 2.42.4-bin, 2.42.4-lib x2, 2.42.4-login x2, 2.42.4-man, 2.42.4-mount x2, 2.42.4-swap x2 -> 2.42.4, 2.42.4-bin, 2.42.4-lib x2, 2.42.4-login, 2.42.4-man, 2.42.4-mount, 2.42.4-swap
+[U.]  #200  uv                              0.13.13 -> 0.14.0
+[U.]  #201  vscode                          1.150.0 -> 1.151.1
+[U*]  #202  wezterm                         0-unstable-2026-12-10 -> 0-unstable-2026-12-21
+[C*]  #203  yt-dlp                          2026.12.12 x2, 2026.12.12-doc, 2026.12.12-man -> 2026.12.12, 2026.12.12-doc, 2026.12.12-man
+[U*]  #204  zsh                             5.9.2, 5.9.2-doc, 5.9.2-info, 5.9.2-man -> 5.9.3, 5.9.3-doc, 5.9.3-info, 5.9.3-man
+[C*]  #205  zstd                            1.6.0 x2, 1.6.0-bin, 1.6.0-dev, 1.6.0-man -> 1.6.0 x2, 1.6.0-bin, 1.6.0-dev, 1.6.0-doc, 1.6.0-man
+[U.]  #206  zxing-cpp                       3.1.1 -> 3.1.1-lib
 Added packages:
-[A.]  #01  dragon-media-backend            0.90.1
-[A+]  #02  firefox-beta-bin                163.0b6
-[A.]  #03  firefox-beta-bin-unwrapped      163.0b6
-[A.]  #04  kissfft-float                   131.2.0
-[A.]  #05  libkcddb                        26.12.0
-[A.]  #06  libmusicbrainz                  5.1.0-unstable-2025-07-12
-[A+]  #07  nixos-rebuild                   27.05
-[A.]  #08  openjfx-modular-sdk             21.0.3+2
-[A.]  #09  python3.14-tibs                 2.0.2
-[A.]  #10  unit-systemd-coredumpd.service  <none>
+[A.]  #01  X-Restart-Triggers-brscan-skey          <none>
+[A.]  #02  avahi-compat                            0.8
+[A.]  #03  brscan-skey                             0.3.6-0
+[A+]  #04  brscan5                                 1.8.1-0
+[A.]  #05  brscan5-etc-files                       <none>
+[A.]  #06  etc-sane.d-dll.d-nixos.conf             <none>
+[A.]  #07  libredirect                             0
+[A.]  #08  lief                                    1.0.0
+[A.]  #09  python3.14-annotated-doc                0.0.4
+[A.]  #10  python3.14-cachecontrol                 0.15.0
+[A.]  #11  python3.14-dasbus                       1.7-unstable-2022-11-10
+[A.]  #12  python3.14-httpcore                     1.0.9
+[A.]  #13  python3.14-httpx                        0.28.1
+[A.]  #14  python3.14-img2pdf                      0.6.3
+[A.]  #15  python3.14-jaraco-text                  4.3.0
+[A.]  #16  python3.14-msgpack                      1.2.4
+[A.]  #17  python3.14-pikepdf                      10.18.4
+[A.]  #18  python3.14-pycryptodome                 4.6.0
+[A.]  #19  python3.14-pyproject-hooks              1.3.3
+[A.]  #20  python3.14-resolvelib                   1.2.1
+[A.]  #21  python3.14-standard-pkg-resources       1.0.0
+[A.]  #22  python3.14-tomli                        2.5.0
+[A.]  #23  python3.14-tomli-w                      1.2.0
+[A.]  #24  python3.14-trustme                      1.2.1
+[A.]  #25  python3.14-truststore                   0.10.5
+[A.]  #26  python3.14-typer                        0.27.3
+[A+]  #27  quickscan                               <none>
+[A+]  #28  quickscan.desktop                       <none>
+[A.]  #29  sRGC.icc                                <none>
+[A.]  #30  setup-hook.sh                           <none>
+[A.]  #31  temporal_capi                           0.2.6
+[A.]  #32  unit-brscan-skey.service                <none>
+[A.]  #33  unit-systemd-coredump-register.service  <none>
 Removed packages:
-[R.]  #1  bridge-utils         1.7.1
-[R-]  #2  firefox              161.0-audio
-[R.]  #3  firefox-unwrapped    161.0-audio
-[R.]  #4  level-zero           1.34.0
-[R-]  #5  nixos-rebuild-ng     27.05
-[R.]  #6  onnxruntime          1.27.1
-[R.]  #7  openvino             2026.4.0-lib
-[R.]  #8  python3.14-bitarray  3.10.1
-Closure size: 2910 -> 2912 (2877 paths added, 2875 paths removed, delta +2, disk usage -120.8MiB).
+[R.]  #1  etc-sane.d-dll.conf         <none>
+[R.]  #2  etc-sane.d-net.conf         <none>
+[R.]  #3  python3.14-dasbus-unstable  11-10-2022
+[R.]  #4  python3.14-mako             1.4.1
+Closure size: 2912 -> 2934 (2905 paths added, 2883 paths removed, delta +22, disk usage +50.3MiB).
