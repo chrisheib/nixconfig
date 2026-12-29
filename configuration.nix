@@ -28,6 +28,20 @@
     ./orca.nix
   ];
 
+  # Temporary boot entry to test whether Linux 7.4 causes the Wine startup hang.
+  specialisation.poe2-kernel-test.configuration.boot.kernelPackages = lib.mkForce (
+    (import
+      (builtins.fetchTarball {
+        url = "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.xz";
+        sha256 = "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=";
+      })
+      {
+        system = pkgs.stdenv.hostPlatform.system;
+        config = import ./nixpkgs-config.nix;
+      }
+    ).linuxPackages_latest
+  );
+
   nixpkgs = {
     # Load shared import-time config so flakes and the module system agree.
     config = import ./nixpkgs-config.nix;
