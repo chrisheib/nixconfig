@@ -1,5 +1,10 @@
 # Brother ADS-1300 (USB document scanner) with a "quickscan to paperless" action.
-{ pkgs, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 let
   quickscan = pkgs.writeShellApplication {
     name = "quickscan";
@@ -30,6 +35,17 @@ let
   brscan-skey = pkgs.callPackage ../derivations/brscan-skey.nix {
     onButton = "${quickscan}/bin/quickscan";
   };
+
+  # brscan-skey never polls models it has no plaintext entry for, and Brother
+  # ships none for the ADS-1300. The keys additionally have to be assigned in the
+  # scanner itself (Brother Remote Setup / iPrint&Scan on Windows or macOS).
+  brscan5Etc =
+    pkgs.runCommand "brscan5-etc-ads1300" { }
+      ''
+        cp -rL ${config.environment.etc."opt/brother/scanner/models".source}/.. $out
+        chmod -R u+w $out
+        printf '[Support Model]\n0x0706,315,1,"ADS-1300"\n' > $out/models/brscan5ext_99.ini
+      '';
 in
 {
   hardware.sane = {
@@ -58,6 +74,7 @@ in
     "L+ /opt/brother/scanner/brscan-skey - - - - ${brscan-skey}/opt/brother/scanner/brscan-skey"
     "L+ /opt/brother/scanner/brscan5/brsaneconfig5 - - - - ${pkgs.brscan5}/bin/brsaneconfig5"
   ];
+  environment.etc."opt/brother/scanner/brscan5".source = lib.mkForce brscan5Etc;
   environment.etc."opt/brother/scanner/brscan-skey/brscan-snmp.cfg".source =
     "${brscan-skey}/opt/brother/scanner/brscan-skey/brscan-snmp.cfg";
 
@@ -72,7 +89,10 @@ in
       coreutils
       hostname
     ];
-    restartTriggers = [ brscan-skey ];
+    restartTriggers = [
+      brscan-skey
+      brscan5Etc
+    ];
     serviceConfig = {
       ExecStart = "/opt/brother/scanner/brscan-skey/brscan-skey-exe -f";
       Restart = "always";

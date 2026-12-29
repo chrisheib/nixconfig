@@ -15,3 +15,11 @@
 ## Scanner (Brother ADS-1300, 04f9:0706)
 - Setup lives in `modules/brother-scanner.nix`; needs brscan5, it is not driverless (vendor-specific USB interfaces).
 - Upload target: ssh alias `minischiff`, `/home/schiff/docker/paperless/consume`.
+- `systemd-run --user --wait --pipe -- <cmd>` runs with the real `/etc`; wrap in `bwrap --dev-bind / /`
+  plus extra `--bind`s to test config changes without rebuilding (ssh breaks inside bwrap).
+- `strace` and `bubblewrap` need the `^out` output: `nix build --print-out-paths nixpkgs#strace^out`.
+- USB captures (`usbmon`) need root, so the user has to run them.
+- Load sheets face down, top edge first; otherwise scans come out upside down.
+- `brscan-skey` ignores the ADS-1300 without a plaintext model entry (added by the module). With it, the daemon
+  polls the scanner (vendor request `c0 03`, reply `05 10 03 00 00`), but keys 1-3 still blink orange and the
+  reply never changes. Keys likely need assigning via Brother Remote Setup / iPrint&Scan (Windows/macOS); untested.
