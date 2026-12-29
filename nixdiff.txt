@@ -1,5 +1,35 @@
 <<< /run/current-system
 >>> result
-Added packages:
-[A.]  #1  brscan5-etc-ads1300  <none>
-Closure size: 2934 -> 2935 (6 paths added, 5 paths removed, delta +1, disk usage +25.3KiB).
+Version changes:
+[C.]  #01  55-nixos-aslr-entropy.conf             <none> -> <none> x2
+[C.]  #02  X-Reload-Triggers-polkit               <none> -> <none> x2
+[C.]  #03  X-Restart-Triggers-dbus-broker         <none> -> <none> x2
+[C.]  #04  bash                                   5.3p20 x2 -> 5.3p20 x3
+[C*]  #05  cpupower                               7.4 -> 7.3.9, 7.4
+[C*]  #06  dbus                                   1, 1.16.6 x2, 1.16.6-dev, 1.16.6-doc, 1.16.6-lib x2, 1.16.6-man -> 1 x2, 1.16.6 x2, 1.16.6-dev, 1.16.6-doc, 1.16.6-lib x2, 1.16.6-man
+[C.]  #07  etc                                    <none> -> <none> x2
+[C.]  #08  gcc                                    16.2.0-lib x2, 16.2.0-libgcc x2 -> 16.2.0-lib x3, 16.2.0-libgcc x3
+[C*]  #09  glibc                                  2.44-94 x2, 2.44-94-bin x2, 2.44-94-dev, 2.44-94-getent -> 2.44-79, 2.44-94 x2, 2.44-94-bin x2, 2.44-94-dev, 2.44-94-getent
+[C.]  #10  initrd-linux                           7.4 -> 7.3.9, 7.4
+[C*]  #11  kmod                                   34.2 x2, 34.2-lib, 34.2-man -> 31-lib, 34.2 x2, 34.2-lib, 34.2-man
+[C.]  #12  libidn2                                2.3.8 x2 -> 2.3.8 x3
+[C.]  #13  libunistring                           1.4.2 x2 -> 1.4.2 x3
+[C.]  #14  linux                                  7.4, 7.4-modules x2 -> 7.3.9, 7.3.9-modules x2, 7.4, 7.4-modules x2
+[C.]  #15  maccel-dkms                            0.5.9 -> 0.5.9 x2
+[C*]  #16  nixos-configuration-reference-manpage  <none> -> <none> x2
+[C*]  #17  nixos-help                             <none> x2 -> <none> x4
+[C*]  #18  nixos-manual-html                      <none> -> <none> x2
+[C.]  #19  nixos-system-nixos                     27.05.20261228.c4761e9 -> 27.05.20261228.c4761e9 x2
+[C*]  #20  nixos-version                          <none> -> <none> x2
+[C*]  #21  pciutils                               3.15.0, 3.15.0-man -> 3.15.0 x2, 3.15.0-man
+[C.]  #22  system-path                            <none> -> <none> x2
+[C.]  #23  system-units                           <none> -> <none> x2
+[C.]  #24  unit-accounts-daemon.service           <none> -> <none> x2
+[C.]  #25  unit-cpufreq.service                   <none> -> <none> x2
+[C.]  #26  unit-dbus-broker.service               <none> x2 -> <none> x4
+[C.]  #27  unit-polkit.service                    <none> -> <none> x2
+[C.]  #28  user-units                             <none> -> <none> x2
+[C.]  #29  xgcc                                   16.2.0-libgcc x2 -> 16.2.0-libgcc x3
+[C*]  #30  xz                                     5.8.4 x2, 5.8.4-bin, 5.8.4-dev, 5.8.4-doc, 5.8.4-man -> 5.8.4 x3, 5.8.4-bin, 5.8.4-dev, 5.8.4-doc, 5.8.4-man
+[C*]  #31  zstd                                   1.6.0 x2, 1.6.0-bin, 1.6.0-dev, 1.6.0-doc, 1.6.0-man -> 1.6.0 x3, 1.6.0-bin, 1.6.0-dev, 1.6.0-doc, 1.6.0-man
+Closure size: 2935 -> 2971 (49 paths added, 13 paths removed, delta +36, disk usage +366.3MiB).
